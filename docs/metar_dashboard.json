@@ -1,286 +1,262 @@
 {
-  "generated_at": "2026-11-28T18:48:57.776733+00:00",
+  "generated_at": "2026-11-29T00:25:48.656276+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 1100,
-    "observations_retained": 1617637,
-    "messages_ingested": 1663166,
+    "stations": 1098,
+    "observations_retained": 1618735,
+    "messages_ingested": 1664264,
     "dedupe_pct": 2.7,
-    "runs": 1538
+    "runs": 1539
   },
   "station_mix": {
-    "K": 992,
+    "K": 991,
     "C": 90,
-    "M": 18
+    "M": 17
   },
   "flight_categories": {
-    "LIFR": 30,
-    "IFR": 25,
-    "MVFR": 83,
-    "VFR": 879
+    "LIFR": 11,
+    "IFR": 16,
+    "MVFR": 108,
+    "VFR": 880
   },
   "top_gusts": [
     {
-      "station": "KRTN",
-      "name": "Raton/Crews Fld, NM, US",
+      "station": "KPUB",
+      "name": "Pueblo Mem Arpt, CO, US",
+      "gust_kt": 59,
+      "observed_at": "2026-11-28T23:53:00+00:00"
+    },
+    {
+      "station": "KTAD",
+      "name": "Trinidad/Stokes Arpt, CO, US",
+      "gust_kt": 57,
+      "observed_at": "2026-11-28T23:54:00+00:00"
+    },
+    {
+      "station": "KLHX",
+      "name": "La Junta Muni, CO, US",
+      "gust_kt": 52,
+      "observed_at": "2026-11-28T23:53:00+00:00"
+    },
+    {
+      "station": "K8V7",
+      "name": "Springfield Muni, CO, US",
       "gust_kt": 47,
-      "observed_at": "2026-11-28T17:53:00+00:00"
+      "observed_at": "2026-11-29T00:10:00+00:00"
     },
     {
-      "station": "KDKK",
-      "name": "Dunkirk/Chautauqua Cnty, NY, US",
-      "gust_kt": 46,
-      "observed_at": "2026-11-28T17:53:00+00:00"
-    },
-    {
-      "station": "KASE",
-      "name": "Aspen/Pitkin Cnty, CO, US",
+      "station": "KLIC",
+      "name": "Limon Muni, CO, US",
       "gust_kt": 44,
-      "observed_at": "2026-11-28T18:27:00+00:00"
+      "observed_at": "2026-11-28T23:55:00+00:00"
     },
     {
-      "station": "KC08",
-      "name": "Westcliffe/Silver West Arpt, CO, US",
-      "gust_kt": 42,
-      "observed_at": "2026-11-28T18:35:00+00:00"
+      "station": "KCOS",
+      "name": "Colorado Spring Arpt, CO, US",
+      "gust_kt": 43,
+      "observed_at": "2026-11-29T00:18:00+00:00"
     },
     {
-      "station": "KCAG",
-      "name": "Craig-Moffat Arpt, CO, US",
-      "gust_kt": 41,
-      "observed_at": "2026-11-28T17:53:00+00:00"
-    },
-    {
-      "station": "K0CO",
-      "name": "Berthoud Pass, CO, US",
-      "gust_kt": 40,
-      "observed_at": "2026-11-28T18:35:00+00:00"
-    },
-    {
-      "station": "KTCC",
-      "name": "Tucumcari Muni, NM, US",
-      "gust_kt": 40,
-      "observed_at": "2026-11-28T18:38:00+00:00"
-    },
-    {
-      "station": "KCYS",
-      "name": "Cheyenne Rgnl, WY, US",
-      "gust_kt": 39,
-      "observed_at": "2026-11-28T18:31:00+00:00"
-    },
-    {
-      "station": "K4V1",
-      "name": "Walsenburg/Spanish Peaks Arfld, CO, US",
-      "gust_kt": 38,
-      "observed_at": "2026-11-28T18:35:00+00:00"
+      "station": "KITR",
+      "name": "Burlington/Kit Carson Cnty, CO, US",
+      "gust_kt": 43,
+      "observed_at": "2026-11-28T23:53:00+00:00"
     },
     {
       "station": "KCQC",
       "name": "Clines Corners, NM, US",
-      "gust_kt": 36,
-      "observed_at": "2026-11-28T17:53:00+00:00"
+      "gust_kt": 41,
+      "observed_at": "2026-11-28T23:53:00+00:00"
     },
     {
-      "station": "KRIL",
-      "name": "Rifle/Garfield Cnty, CO, US",
-      "gust_kt": 36,
-      "observed_at": "2026-11-28T18:08:00+00:00"
+      "station": "KSAF",
+      "name": "Santa Fe Cnty Muni, NM, US",
+      "gust_kt": 41,
+      "observed_at": "2026-11-28T23:53:00+00:00"
     },
     {
-      "station": "KPUB",
-      "name": "Pueblo Mem Arpt, CO, US",
-      "gust_kt": 35,
-      "observed_at": "2026-11-28T17:53:00+00:00"
+      "station": "KMCK",
+      "name": "McCook Muni, NE, US",
+      "gust_kt": 41,
+      "observed_at": "2026-11-28T23:53:00+00:00"
+    },
+    {
+      "station": "KEHA",
+      "name": "Elkhart/Morton Cnty, KS, US",
+      "gust_kt": 40,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "KLAA",
+      "name": "Lamar Muni, CO, US",
+      "gust_kt": 40,
+      "observed_at": "2026-11-29T00:16:00+00:00"
     }
   ],
   "alerts": [
     {
       "station": "KSMP",
       "name": "Stampede Pass, WA, US",
-      "category": "IFR",
+      "category": "LIFR",
       "gust_kt": 0,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-11-28T18:46:00+00:00"
+      "visibility_mi": 0.5,
+      "observed_at": "2026-11-29T00:24:00+00:00"
     },
     {
-      "station": "KGCC",
-      "name": "Gillette/Campbell Cnty, WY, US",
-      "category": "IFR",
-      "gust_kt": 13,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-11-28T18:46:00+00:00"
-    },
-    {
-      "station": "KRME",
-      "name": "Rome/Griffiss Intl, NY, US",
-      "category": "IFR",
-      "gust_kt": 7,
-      "visibility_mi": 3.0,
-      "observed_at": "2026-11-28T18:46:00+00:00"
-    },
-    {
-      "station": "KLND",
-      "name": "Lander/Hunt Fld, WY, US",
-      "category": "IFR",
-      "gust_kt": 7,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-11-28T18:43:00+00:00"
-    },
-    {
-      "station": "CYRQ",
-      "name": "Trois-Rivi\u00e8res, QC, CA",
-      "category": "LIFR",
-      "gust_kt": 5,
-      "visibility_mi": 1.5,
-      "observed_at": "2026-11-28T18:43:00+00:00"
-    },
-    {
-      "station": "KDGW",
-      "name": "Douglas/Converse Cnty, WY, US",
-      "category": "LIFR",
-      "gust_kt": 11,
-      "visibility_mi": 0.75,
-      "observed_at": "2026-11-28T18:42:00+00:00"
-    },
-    {
-      "station": "KLAR",
-      "name": "Laramie Rgnl, WY, US",
-      "category": "IFR",
-      "gust_kt": 22,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-11-28T18:41:00+00:00"
-    },
-    {
-      "station": "KCPR",
-      "name": "Casper/Natrona Cnty, WY, US",
+      "station": "KSHR",
+      "name": "Sheridan Cnty Arpt, WY, US",
       "category": "IFR",
       "gust_kt": 25,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-11-28T18:40:00+00:00"
-    },
-    {
-      "station": "KAIA",
-      "name": "Alliance Muni, NE, US",
-      "category": "LIFR",
-      "gust_kt": 19,
-      "visibility_mi": 0.5,
-      "observed_at": "2026-11-28T18:39:00+00:00"
+      "visibility_mi": 2.5,
+      "observed_at": "2026-11-29T00:23:00+00:00"
     },
     {
       "station": "KPTV",
       "name": "Porterville Muni, CA, US",
       "category": "LIFR",
-      "gust_kt": 5,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-11-28T18:38:00+00:00"
-    },
-    {
-      "station": "KTCC",
-      "name": "Tucumcari Muni, NM, US",
-      "category": "LIFR",
-      "gust_kt": 40,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-11-28T18:38:00+00:00"
-    },
-    {
-      "station": "KMSS",
-      "name": "Massena Intl, NY, US",
-      "category": "IFR",
-      "gust_kt": 8,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-11-28T18:38:00+00:00"
-    },
-    {
-      "station": "KMCE",
-      "name": "Merced/Macready Fld, CA, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-11-28T18:37:00+00:00"
-    },
-    {
-      "station": "KCAR",
-      "name": "Caribou Muni, ME, US",
-      "category": "IFR",
-      "gust_kt": 7,
-      "visibility_mi": 6.0,
-      "observed_at": "2026-11-28T18:37:00+00:00"
-    },
-    {
-      "station": "KBBW",
-      "name": "Broken Bow Muni, NE, US",
-      "category": "IFR",
-      "gust_kt": 6,
-      "visibility_mi": 6.0,
-      "observed_at": "2026-11-28T18:36:00+00:00"
-    },
-    {
-      "station": "KELZ",
-      "name": "Wellsville/Tarantine Fld, NY, US",
-      "category": "IFR",
-      "gust_kt": 18,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-11-28T18:36:00+00:00"
-    },
-    {
-      "station": "K63S",
-      "name": "Colville Muni, WA, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-11-28T18:35:00+00:00"
-    },
-    {
-      "station": "K3S8",
-      "name": "Grants Pass Arpt, OR, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-11-28T18:35:00+00:00"
+      "gust_kt": 3,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-11-29T00:22:00+00:00"
     },
     {
       "station": "KOMK",
       "name": "Omak Arpt, WA, US",
       "category": "LIFR",
-      "gust_kt": 5,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-11-28T18:35:00+00:00"
+      "gust_kt": 7,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-11-29T00:21:00+00:00"
     },
     {
-      "station": "K3W7",
-      "name": "Electric City/Grand Coulee Arpt, WA, US",
+      "station": "KGLD",
+      "name": "Goodland/Renner Fld, KS, US",
+      "category": "IFR",
+      "gust_kt": 37,
+      "visibility_mi": 3.0,
+      "observed_at": "2026-11-29T00:20:00+00:00"
+    },
+    {
+      "station": "CYUL",
+      "name": "Montreal/Trudeau Intl, QC, CA",
+      "category": "IFR",
+      "gust_kt": 6,
+      "visibility_mi": 15.0,
+      "observed_at": "2026-11-29T00:20:00+00:00"
+    },
+    {
+      "station": "KCOS",
+      "name": "Colorado Spring Arpt, CO, US",
+      "category": "MVFR",
+      "gust_kt": 43,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-11-29T00:18:00+00:00"
+    },
+    {
+      "station": "KLAA",
+      "name": "Lamar Muni, CO, US",
+      "category": "MVFR",
+      "gust_kt": 40,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-11-29T00:16:00+00:00"
+    },
+    {
+      "station": "CYSC",
+      "name": "Sherbrooke Arpt, QC, CA",
+      "category": "IFR",
+      "gust_kt": 2,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-11-29T00:16:00+00:00"
+    },
+    {
+      "station": "KTEX",
+      "name": "Telluride Rgnl, CO, US",
+      "category": "IFR",
+      "gust_kt": 14,
+      "visibility_mi": 1.5,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "KLLR",
+      "name": "Little River Arpt, CA, US",
       "category": "LIFR",
-      "gust_kt": 0,
+      "gust_kt": 6,
+      "visibility_mi": 9.0,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "K4S1",
+      "name": "Gold Beach Muni, OR, US",
+      "category": "LIFR",
+      "gust_kt": 4,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "K0CO",
+      "name": "Berthoud Pass, CO, US",
+      "category": "LIFR",
+      "gust_kt": 26,
       "visibility_mi": 0.25,
-      "observed_at": "2026-11-28T18:35:00+00:00"
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "K3K3",
+      "name": "Syracuse/Hamilton Cnty, KS, US",
+      "category": "MVFR",
+      "gust_kt": 35,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "KEHA",
+      "name": "Elkhart/Morton Cnty, KS, US",
+      "category": "VFR",
+      "gust_kt": 40,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "KCBK",
+      "name": "Colby/Shaltz Fld, KS, US",
+      "category": "MVFR",
+      "gust_kt": 40,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "KHEQ",
+      "name": "Holyoke Arpt, CO, US",
+      "category": "IFR",
+      "gust_kt": 28,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "CYRQ",
+      "name": "Trois-Rivi\u00e8res, QC, CA",
+      "category": "IFR",
+      "gust_kt": 3,
+      "visibility_mi": 1.75,
+      "observed_at": "2026-11-29T00:15:00+00:00"
+    },
+    {
+      "station": "KBBW",
+      "name": "Broken Bow Muni, NE, US",
+      "category": "IFR",
+      "gust_kt": 23,
+      "visibility_mi": 1.25,
+      "observed_at": "2026-11-29T00:13:00+00:00"
+    },
+    {
+      "station": "KAKO",
+      "name": "Akron/Plains Rgnl, CO, US",
+      "category": "IFR",
+      "gust_kt": 34,
+      "visibility_mi": 3.0,
+      "observed_at": "2026-11-29T00:12:00+00:00"
     }
   ],
   "trend": [
-    {
-      "at": "2026-11-21T22:32:26.885707+00:00",
-      "stations": 1097,
-      "new_observations": 1097,
-      "categories": {
-        "LIFR": 11,
-        "IFR": 40,
-        "MVFR": 144,
-        "VFR": 826
-      },
-      "max_gust_kt": 43
-    },
-    {
-      "at": "2026-11-21T23:01:26.774011+00:00",
-      "stations": 1104,
-      "new_observations": 995,
-      "categories": {
-        "LIFR": 13,
-        "IFR": 43,
-        "MVFR": 127,
-        "VFR": 840
-      },
-      "max_gust_kt": 42
-    },
     {
       "at": "2026-11-22T02:57:56.168562+00:00",
       "stations": 1098,
@@ -520,6 +496,18 @@
         "VFR": 879
       },
       "max_gust_kt": 47
+    },
+    {
+      "at": "2026-11-29T00:25:48.656276+00:00",
+      "stations": 1098,
+      "new_observations": 1098,
+      "categories": {
+        "LIFR": 11,
+        "IFR": 16,
+        "MVFR": 108,
+        "VFR": 880
+      },
+      "max_gust_kt": 59
     }
   ],
   "warnings": []
