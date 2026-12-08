@@ -1,5 +1,11 @@
 # METAR Stream
 
+[![Code quality](https://github.com/yashhooda1/metar-stream/actions/workflows/code-quality.yml/badge.svg)](https://github.com/yashhooda1/metar-stream/actions/workflows/code-quality.yml)
+
+**Live dashboard:** [yashhooda.ai/#metar](https://www.yashhooda.ai/#metar), refreshed from this repo's `data` branch.
+
+![METAR Stream live dashboard: stations reporting, observations retained, current FAA flight categories, and strongest wind gusts](docs/img/metar-dashboard.png)
+
 Real-time ingestion of US aviation weather observations into a Delta Lake
 medallion, via Kafka and Spark Structured Streaming.
 
@@ -41,6 +47,8 @@ python metar_stream.py        # terminal 2
 ```
 
 Requires Python 3.12 or lower (PySpark 3.5.1 does not support 3.13+) and a JRE.
+
+![Spark job, producer, and Delta Lake bronze/gold tables running side by side](docs/img/pipeline-running.png)
 
 
 ## Quality gates
@@ -281,6 +289,8 @@ problem that did not exist. Configuration left unchanged.
 
 The broker was stopped for 181 seconds under a running streaming job, then
 restarted. `failure_demo.py` automates this and captures the evidence.
+
+![failure_demo.py output: broker restarted, silver rows climbing as the job drains the backlog with 0 duplicate keys](docs/img/broker-restart.png)
 
 | claim | evidence |
 |---|---|
