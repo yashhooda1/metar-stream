@@ -38,11 +38,14 @@ git rebase origin/data >> "$LOG" 2>&1 || { log "rebase failed"; git rebase --abo
 
 mkdir -p "$DATA_DIR/docs"
 cp "$PROJECT_DIR/docs/metar_pipeline.json" "$DATA_DIR/docs/metar_pipeline.json"
-# dbt/refresh.sh writes this before calling publish.sh; ship it when present.
-[ -f "$PROJECT_DIR/docs/metar_dbt.json" ] && cp "$PROJECT_DIR/docs/metar_dbt.json" "$DATA_DIR/docs/metar_dbt.json"
+# Ship the dbt snapshot only when dbt/refresh.sh just rebuilt it (it sets
+# PUBLISH_DBT=1). The hourly job must not push a stale local copy over a newer one.
+if [ "${PUBLISH_DBT:-0}" = "1" ] && [ -f "$PROJECT_DIR/docs/metar_dbt.json" ]; then
+    cp "$PROJECT_DIR/docs/metar_dbt.json" "$DATA_DIR/docs/metar_dbt.json"
+fi
 
 git add docs/metar_pipeline.json >> "$LOG" 2>&1
-[ -f docs/metar_dbt.json ] && git add docs/metar_dbt.json >> "$LOG" 2>&1
+[ "${PUBLISH_DBT:-0}" = "1" ] && [ -f docs/metar_dbt.json ] && git add docs/metar_dbt.json >> "$LOG" 2>&1
 if git diff --cached --quiet; then
     log "no change in snapshot"
 else
