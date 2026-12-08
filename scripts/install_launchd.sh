@@ -1,16 +1,16 @@
 #!/usr/bin/env bash
-# macOS: install the hourly publish job and the weekly Delta maintenance job as
+# macOS: install the hourly publish, daily dbt refresh and weekly Delta maintenance jobs as
 # launchd user agents. The macOS counterpart of install_maintenance_timer.sh.
 #
-#   bash scripts/install_launchd.sh            install or update both
-#   bash scripts/install_launchd.sh uninstall  remove both
+#   bash scripts/install_launchd.sh            install or update all three
+#   bash scripts/install_launchd.sh uninstall  remove all three
 set -euo pipefail
 
 [ "$(uname -s)" = "Darwin" ] || { echo "macOS only; on Linux use install_maintenance_timer.sh" >&2; exit 1; }
 
 PROJECT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 AGENTS="$HOME/Library/LaunchAgents"
-LABELS=(com.yashhooda.metar-publish com.yashhooda.metar-delta-maintenance)
+LABELS=(com.yashhooda.metar-publish com.yashhooda.metar-dbt-refresh com.yashhooda.metar-delta-maintenance)
 DOMAIN="gui/$(id -u)"
 
 mkdir -p "$AGENTS"

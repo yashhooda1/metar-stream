@@ -59,10 +59,15 @@ folders and iCloud would try to sync the lake.
 ```bash
 git clone https://github.com/yashhooda1/metar-stream ~/metar-stream
 cd ~/metar-stream
-bash scripts/setup_mac.sh          # brew python@3.12, openjdk@17, tmux; venv; data worktree
+bash scripts/setup_mac.sh          # brew python@3.12, openjdk@17, tmux; venvs; dbt; data worktree
 ./start.sh                         # Redpanda + producer + Spark job in tmux
-bash scripts/install_launchd.sh    # hourly publish + weekly Delta maintenance
+bash scripts/install_launchd.sh    # hourly publish, daily dbt refresh, weekly Delta maintenance
 ```
+
+The daily dbt job (20:41 local) runs `dbt/refresh.sh`: it registers the Silver
+and Spark Gold tables in a local metastore, runs `dbt build`, exports
+`docs/metar_dbt.json` and publishes it. Give the stream about an hour first so
+the Gold windows have closed, then `bash dbt/refresh.sh` builds it on demand.
 
 Docker comes from OrbStack or Docker Desktop; `start.sh` opens whichever is
 installed. The hourly publish job skips itself whenever the Spark job isn't
