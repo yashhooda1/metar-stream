@@ -31,6 +31,11 @@ fct_observations ─────────────────────
 
 ## Setup
 
+On macOS, `scripts/setup_mac.sh` does all of this (a `.venv-dbt` with
+`dbt-spark[session]`, `~/.dbt/profiles.yml`, `dbt deps`), and `dbt/refresh.sh`
+registers the source tables, builds, exports and publishes in one step. The
+manual Thrift-server route below still works on Linux.
+
 1. Register the path-addressed Delta tables in the metastore (once):
 
    ```bash

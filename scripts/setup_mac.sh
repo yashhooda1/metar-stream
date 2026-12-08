@@ -44,6 +44,23 @@ fi
 .venv/bin/pip install -q -r requirements.txt
 .venv/bin/python -c 'import pyspark, delta, confluent_kafka; print("   pyspark", pyspark.__version__)'
 
+echo ">> dbt venv (.venv-dbt; kept apart from the pipeline's because dbt pins conflict)"
+if [ ! -x .venv-dbt/bin/python ] || ! .venv-dbt/bin/python -c 'import sys; sys.exit(sys.version_info[:2] != (3, 12))'; then
+    rm -rf .venv-dbt
+    "$PY" -m venv .venv-dbt
+fi
+.venv-dbt/bin/pip install -q --upgrade pip
+# session method: dbt drives an in-process PySpark, so pin the same Spark/Delta as the stream.
+.venv-dbt/bin/pip install -q "pyspark==3.5.1" "delta-spark==3.2.0" "dbt-core~=1.12.0" "dbt-spark[session]"
+mkdir -p "$HOME/.dbt"
+if [ ! -f "$HOME/.dbt/profiles.yml" ]; then
+    cp dbt/profiles.example.yml "$HOME/.dbt/profiles.yml"
+elif ! grep -q '^metar_spark:' "$HOME/.dbt/profiles.yml"; then
+    { echo; cat dbt/profiles.example.yml; } >> "$HOME/.dbt/profiles.yml"
+fi
+(cd dbt && ../.venv-dbt/bin/dbt deps --quiet)
+.venv-dbt/bin/dbt --version | sed -n 2p
+
 echo ">> data-branch worktree at $DATA_DIR (publish.sh pushes snapshots from here)"
 if [ ! -d "$DATA_DIR/.git" ] && [ ! -f "$DATA_DIR/.git" ]; then
     git fetch origin data:refs/remotes/origin/data
@@ -53,5 +70,6 @@ fi
 echo
 echo "Done. Next:"
 echo "  ./start.sh                       Redpanda + producer + Spark job in tmux"
-echo "  bash scripts/install_launchd.sh  hourly publish + weekly Delta maintenance"
+echo "  bash scripts/install_launchd.sh  hourly publish, daily dbt refresh, weekly Delta maintenance"
+echo "  bash dbt/refresh.sh              build dbt + publish now (needs ~1h of stream data first)"
 echo "  ./publish.sh && tail publish.log publish once by hand to check git push works"

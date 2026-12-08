@@ -29,7 +29,9 @@ models:
       +incremental_strategy: merge
       # Keep dbt-built tables inside the lake rather than Spark's default
       # warehouse dir. Add this path to delta_maintenance.py's allow-list.
-      +location_root: /home/yashh/metar-stream/lake/gold_dbt
+      # dbt/refresh.sh exports METAR_LAKE_PATH as an absolute path; the default
+      # resolves from dbt/, where dbt is always run.
+      +location_root: "{{ env_var('METAR_LAKE_PATH', '../lake') }}/gold_dbt"
     audit:
       +schema: metar_audit
       +materialized: view
