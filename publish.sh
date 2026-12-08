@@ -6,22 +6,23 @@
 # never touches your working files.
 set -uo pipefail
 
-PROJECT_DIR="$HOME/metar-stream"
-DATA_DIR="$HOME/metar-data"
+# PROJECT_DIR, PATH/JAVA_HOME setup, count_procs and take_lock live here.
+source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/scripts/env.sh"
+# The data-branch worktree sits next to the repo (~/metar-data for ~/metar-stream).
+DATA_DIR="${METAR_DATA_DIR:-$(dirname "$PROJECT_DIR")/metar-data}"
 LOG="$PROJECT_DIR/publish.log"
 
 cd "$PROJECT_DIR" || exit 1
 
 # Only one publish at a time. Concurrent Spark sessions contend over the Ivy
 # cache and produce "unknown resolver null" resolution failures.
-exec 9>"$PROJECT_DIR/.publish.lock"
-flock -n 9 || exit 0
+take_lock metar-stream-publish || exit 0
 
 log() { echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] $*" >> "$LOG"; }
 log "--- publish start ---"
 
 if ! docker info >/dev/null 2>&1; then log "docker down, skipping"; exit 0; fi
-if [ "$(pgrep -fc metar_stream 2>/dev/null || echo 0)" -eq 0 ]; then log "spark not running, skipping"; exit 0; fi
+if [ "$(count_procs metar_stream)" -eq 0 ]; then log "spark not running, skipping"; exit 0; fi
 [ -d "$DATA_DIR" ] || { log "worktree missing at $DATA_DIR"; exit 1; }
 
 source "$PROJECT_DIR/.venv/bin/activate" || { log "venv missing"; exit 1; }
@@ -37,8 +38,11 @@ git rebase origin/data >> "$LOG" 2>&1 || { log "rebase failed"; git rebase --abo
 
 mkdir -p "$DATA_DIR/docs"
 cp "$PROJECT_DIR/docs/metar_pipeline.json" "$DATA_DIR/docs/metar_pipeline.json"
+# dbt/refresh.sh writes this before calling publish.sh; ship it when present.
+[ -f "$PROJECT_DIR/docs/metar_dbt.json" ] && cp "$PROJECT_DIR/docs/metar_dbt.json" "$DATA_DIR/docs/metar_dbt.json"
 
 git add docs/metar_pipeline.json >> "$LOG" 2>&1
+[ -f docs/metar_dbt.json ] && git add docs/metar_dbt.json >> "$LOG" 2>&1
 if git diff --cached --quiet; then
     log "no change in snapshot"
 else

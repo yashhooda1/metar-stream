@@ -1,17 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT_DIR="${METAR_STREAM_HOME:-$HOME/metar-stream}"
+# PROJECT_DIR (METAR_STREAM_HOME or this repo), PATH/JAVA_HOME and take_lock.
+source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/scripts/env.sh"
 LAKE_ROOT="${LAKE_PATH:-$PROJECT_DIR/lake}"
 RETENTION_HOURS="${VACUUM_RETENTION_HOURS:-168}"
 STATE_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/metar-stream"
-RUNTIME_DIR="${XDG_RUNTIME_DIR:-/tmp}"
-LOCK_FILE="$RUNTIME_DIR/metar-stream-delta-maintenance.lock"
 LOG_FILE="$STATE_DIR/delta-maintenance.log"
 
 mkdir -p "$STATE_DIR"
-exec 9>"$LOCK_FILE"
-if ! flock -n 9; then
+if ! take_lock metar-stream-delta-maintenance; then
     echo "Delta maintenance is already running; refusing to overlap." >&2
     exit 75
 fi
