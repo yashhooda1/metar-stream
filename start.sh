@@ -1,19 +1,13 @@
 #!/usr/bin/env bash
 set -uo pipefail
 
-PROJECT_DIR="$HOME/metar-stream"
+# PROJECT_DIR, PATH/JAVA_HOME setup, count_procs and ensure_docker live here.
+source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/scripts/env.sh"
 SESSION="metar"
 VENV="$PROJECT_DIR/.venv/bin/activate"
 
 cd "$PROJECT_DIR" || { echo "no $PROJECT_DIR"; exit 1; }
-
-# pgrep -c prints "0" and exits non-zero when nothing matches, so a plain
-# `|| echo 0` fallback appends a second zero. Normalise here instead.
-count_procs() {
-    local n
-    n=$(pgrep -fc "$1" 2>/dev/null)
-    echo "${n:-0}"
-}
+command -v tmux >/dev/null 2>&1 || { echo "tmux not found (macOS: brew install tmux)"; exit 1; }
 
 status() {
     echo "--- docker daemon ---"
@@ -41,12 +35,8 @@ case "${1:-start}" in
     stop)   stop_procs; exit 0 ;;
 esac
 
-if ! docker info >/dev/null 2>&1; then
-    echo ">> starting docker"
-    sudo systemctl start docker 2>/dev/null || sudo service docker start
-    for _ in $(seq 1 30); do docker info >/dev/null 2>&1 && break; sleep 1; done
-fi
-docker info >/dev/null 2>&1 || { echo "docker failed to start"; exit 1; }
+docker info >/dev/null 2>&1 || echo ">> starting docker"
+ensure_docker || { echo "docker failed to start"; exit 1; }
 
 echo ">> bringing up containers"
 docker compose up -d
@@ -68,12 +58,12 @@ fi
 
 if [ "$PROD_RUNNING" -eq 0 ]; then
     echo ">> starting producer"
-    tmux send-keys -t "$SESSION:producer" "cd $PROJECT_DIR && source $VENV && python metar_producer.py" C-m
+    tmux send-keys -t "$SESSION:producer" "cd '$PROJECT_DIR' && export METAR_STREAM_HOME='$PROJECT_DIR' && source scripts/env.sh && source '$VENV' && python metar_producer.py" C-m
 fi
 
 if [ "$SPARK_RUNNING" -eq 0 ]; then
     echo ">> starting spark job"
-    tmux send-keys -t "$SESSION:spark" "cd $PROJECT_DIR && source $VENV && python metar_stream.py" C-m
+    tmux send-keys -t "$SESSION:spark" "cd '$PROJECT_DIR' && export METAR_STREAM_HOME='$PROJECT_DIR' && source scripts/env.sh && source '$VENV' && python metar_stream.py" C-m
 fi
 
 sleep 5

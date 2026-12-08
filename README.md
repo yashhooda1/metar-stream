@@ -50,6 +50,33 @@ Requires Python 3.12 or lower (PySpark 3.5.1 does not support 3.13+) and a JRE.
 
 ![Spark job, producer, and Delta Lake bronze/gold tables running side by side](docs/img/pipeline-running.png)
 
+### On a Mac
+
+The scripts run on macOS (Apple Silicon or Intel) as well as Linux/WSL. Clone to
+`~/metar-stream`, not Desktop/Documents/iCloud: launchd can't read those
+folders and iCloud would try to sync the lake.
+
+```bash
+git clone https://github.com/yashhooda1/metar-stream ~/metar-stream
+cd ~/metar-stream
+bash scripts/setup_mac.sh          # brew python@3.12, openjdk@17, tmux; venv; data worktree
+./start.sh                         # Redpanda + producer + Spark job in tmux
+bash scripts/install_launchd.sh    # hourly publish + weekly Delta maintenance
+```
+
+Docker comes from OrbStack or Docker Desktop; `start.sh` opens whichever is
+installed. The hourly publish job skips itself whenever the Spark job isn't
+running, so it can stay loaded. Keep the Mac awake while streaming
+(`caffeinate -is ./start.sh`, or System Settings › Battery › prevent sleep on
+power adapter); a sleeping Mac pauses the stream and it resumes from its
+checkpoints on wake.
+
+**Moving the lake from another machine.** Delta tables are plain files, so copy
+`lake/` across but leave out `lake/_checkpoints/`. Checkpoints hold Kafka offsets
+for the old broker, and the new Redpanda starts at offset 0. Without them Spark
+starts each sink fresh against the existing tables. Skipping the copy also
+works; the counters just start again from zero.
+
 
 ## Quality gates
 
@@ -127,6 +154,9 @@ desired.
 
 A user-level systemd timer runs maintenance weekly on the persistent streaming
 host, with overlap protection and durable logs:
+
+On macOS, `bash scripts/install_launchd.sh` installs the same weekly job as a
+launchd agent (`ops/launchd/`), logging to `maintenance.launchd.log`. On Linux:
 
 ```bash
 bash scripts/install_maintenance_timer.sh
