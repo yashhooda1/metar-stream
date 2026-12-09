@@ -1,26 +1,29 @@
 {
-  "generated_at": "2026-12-09T03:04:08.333115+00:00",
+  "generated_at": "2026-12-09T15:32:20.022158+00:00",
   "models": {
-    "observations": 102077,
-    "station_hours": 77821,
+    "observations": 113865,
+    "station_hours": 88100,
     "stations": 1128,
-    "transitions": 8391
+    "transitions": 9195
   },
   "tests": {
     "total": 33,
     "passed": 33
   },
   "parity": {
-    "hours_compared": 77821,
-    "hours_mismatched": 0,
-    "pct": 100.0,
-    "by_type": {}
+    "hours_compared": 88100,
+    "hours_mismatched": 132,
+    "pct": 99.85,
+    "by_type": {
+      "COUNT_MISMATCH": 5,
+      "MISSING_IN_SPARK": 127
+    }
   },
   "ceiling_parser": {
-    "graded": 95376,
-    "agree": 95375,
-    "non_trivial": 28638,
-    "non_trivial_agree": 28637,
-    "derived_only": 1991
+    "graded": 106328,
+    "agree": 106327,
+    "non_trivial": 32861,
+    "non_trivial_agree": 32860,
+    "derived_only": 2191
   }
 }
