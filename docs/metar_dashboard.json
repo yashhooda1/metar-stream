@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-12T13:23:47.064958+00:00",
+  "generated_at": "2026-12-12T13:33:36.969811+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 918,
-    "observations_retained": 1665518,
-    "messages_ingested": 1711815,
-    "dedupe_pct": 2.7,
-    "runs": 1584
+    "stations": 911,
+    "observations_retained": 1665541,
+    "messages_ingested": 1712726,
+    "dedupe_pct": 2.8,
+    "runs": 1585
   },
   "station_mix": {
-    "K": 816,
-    "C": 89,
+    "K": 810,
+    "C": 88,
     "M": 13
   },
   "flight_categories": {
     "LIFR": 18,
-    "IFR": 12,
-    "MVFR": 56,
-    "VFR": 756
+    "IFR": 15,
+    "MVFR": 57,
+    "VFR": 748
   },
   "top_gusts": [
     {
@@ -32,6 +32,12 @@
       "name": "Tulsa Intl Arpt, OK, US",
       "gust_kt": 35,
       "observed_at": "2026-12-12T12:53:00+00:00"
+    },
+    {
+      "station": "KXWA",
+      "name": "Williston/Basin Intl, ND, US",
+      "gust_kt": 35,
+      "observed_at": "2026-12-12T13:29:00+00:00"
     },
     {
       "station": "CYBR",
@@ -86,22 +92,88 @@
       "name": "Coffeyville Muni, KS, US",
       "gust_kt": 31,
       "observed_at": "2026-12-12T12:52:00+00:00"
-    },
-    {
-      "station": "CYEN",
-      "name": "Estevan Arpt, SK, CA",
-      "gust_kt": 31,
-      "observed_at": "2026-12-12T13:20:00+00:00"
     }
   ],
   "alerts": [
     {
-      "station": "KMSO",
-      "name": "Missoula Intl, MT, US",
+      "station": "KEUG",
+      "name": "Eugene/Mahlon Sweet Fld, OR, US",
+      "category": "LIFR",
+      "gust_kt": 7,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-12T13:30:00+00:00"
+    },
+    {
+      "station": "KMPV",
+      "name": "Montpelier/Knapp Arpt, VT, US",
+      "category": "IFR",
+      "gust_kt": 6,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-12T13:30:00+00:00"
+    },
+    {
+      "station": "CZPC",
+      "name": "Pincher Creek Arpt, AB, CA",
+      "category": "LIFR",
+      "gust_kt": 4,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-12T13:29:00+00:00"
+    },
+    {
+      "station": "KXWA",
+      "name": "Williston/Basin Intl, ND, US",
+      "category": "MVFR",
+      "gust_kt": 35,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-12T13:29:00+00:00"
+    },
+    {
+      "station": "KLBX",
+      "name": "Angleton/Texas Gulf Coast Rgnl, TX, US",
       "category": "IFR",
       "gust_kt": 3,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-12T13:26:00+00:00"
+    },
+    {
+      "station": "KHYI",
+      "name": "San Marcos Muni, TX, US",
+      "category": "LIFR",
+      "gust_kt": 3,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-12-12T13:26:00+00:00"
+    },
+    {
+      "station": "KSLK",
+      "name": "Saranac Lake/Adirondack Rgnl, NY, US",
+      "category": "IFR",
+      "gust_kt": null,
       "visibility_mi": 2.5,
-      "observed_at": "2026-12-12T13:21:00+00:00"
+      "observed_at": "2026-12-12T13:26:00+00:00"
+    },
+    {
+      "station": "KPOE",
+      "name": "Fort Polk AAF, LA, US",
+      "category": "IFR",
+      "gust_kt": 8,
+      "visibility_mi": 1.13,
+      "observed_at": "2026-12-12T13:25:00+00:00"
+    },
+    {
+      "station": "KCHA",
+      "name": "Chattanooga Metro, TN, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-12T13:23:00+00:00"
+    },
+    {
+      "station": "KAST",
+      "name": "Astoria Rgnl, OR, US",
+      "category": "LIFR",
+      "gust_kt": 4,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-12-12T13:22:00+00:00"
     },
     {
       "station": "KHLN",
@@ -112,20 +184,12 @@
       "observed_at": "2026-12-12T13:21:00+00:00"
     },
     {
-      "station": "KEVW",
-      "name": "Evanston/Uinta Cnty, WY, US",
+      "station": "KMSO",
+      "name": "Missoula Intl, MT, US",
       "category": "IFR",
-      "gust_kt": 9,
+      "gust_kt": 3,
       "visibility_mi": 2.5,
       "observed_at": "2026-12-12T13:21:00+00:00"
-    },
-    {
-      "station": "CZPC",
-      "name": "Pincher Creek Arpt, AB, CA",
-      "category": "LIFR",
-      "gust_kt": 2,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-12T13:19:00+00:00"
     },
     {
       "station": "KHDO",
@@ -190,70 +254,6 @@
       "gust_kt": 4,
       "visibility_mi": 0.75,
       "observed_at": "2026-12-12T13:15:00+00:00"
-    },
-    {
-      "station": "K06D",
-      "name": "Rolla Muni, ND, US",
-      "category": "MVFR",
-      "gust_kt": 42,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-12T13:15:00+00:00"
-    },
-    {
-      "station": "KRBG",
-      "name": "Roseburg Rgnl, OR, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-12T13:14:00+00:00"
-    },
-    {
-      "station": "KMPV",
-      "name": "Montpelier/Knapp Arpt, VT, US",
-      "category": "IFR",
-      "gust_kt": 4,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-12T13:14:00+00:00"
-    },
-    {
-      "station": "KAST",
-      "name": "Astoria Rgnl, OR, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-12T13:10:00+00:00"
-    },
-    {
-      "station": "KSMP",
-      "name": "Stampede Pass, WA, US",
-      "category": "LIFR",
-      "gust_kt": 3,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-12-12T13:09:00+00:00"
-    },
-    {
-      "station": "KAUS",
-      "name": "Austin/Bergstrom Intl, TX, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 4.0,
-      "observed_at": "2026-12-12T13:08:00+00:00"
-    },
-    {
-      "station": "KOTH",
-      "name": "North Bend/SW Oregon Rgnl, OR, US",
-      "category": "LIFR",
-      "gust_kt": 6,
-      "visibility_mi": 9.0,
-      "observed_at": "2026-12-12T13:05:00+00:00"
-    },
-    {
-      "station": "KEUG",
-      "name": "Eugene/Mahlon Sweet Fld, OR, US",
-      "category": "LIFR",
-      "gust_kt": 6,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-12T13:03:00+00:00"
     }
   ],
   "trend": [
@@ -590,6 +590,18 @@
         "IFR": 12,
         "MVFR": 56,
         "VFR": 756
+      },
+      "max_gust_kt": 42
+    },
+    {
+      "at": "2026-12-12T13:33:36.969811+00:00",
+      "stations": 911,
+      "new_observations": 23,
+      "categories": {
+        "LIFR": 18,
+        "IFR": 15,
+        "MVFR": 57,
+        "VFR": 748
       },
       "max_gust_kt": 42
     }
