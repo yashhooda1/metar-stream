@@ -1,36 +1,31 @@
 {
-  "generated_at": "2026-12-17T19:00:10.768887+00:00",
+  "generated_at": "2026-12-17T19:39:18.344413+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 189,
-    "observations_retained": 1684544,
-    "messages_ingested": 1733151,
+    "stations": 1097,
+    "observations_retained": 1685533,
+    "messages_ingested": 1734248,
     "dedupe_pct": 2.8,
-    "runs": 1607
+    "runs": 1608
   },
   "station_mix": {
-    "K": 165,
-    "C": 24
+    "K": 989,
+    "C": 90,
+    "M": 18
   },
   "flight_categories": {
-    "LIFR": 2,
-    "IFR": 4,
-    "MVFR": 17,
-    "VFR": 145
+    "LIFR": 15,
+    "IFR": 55,
+    "MVFR": 127,
+    "VFR": 816
   },
   "top_gusts": [
     {
       "station": "K0CO",
       "name": "Berthoud Pass, CO, US",
-      "gust_kt": 41,
-      "observed_at": "2026-12-17T18:55:00+00:00"
-    },
-    {
-      "station": "CZPC",
-      "name": "Pincher Creek Arpt, AB, CA",
-      "gust_kt": 41,
-      "observed_at": "2026-12-17T18:46:00+00:00"
+      "gust_kt": 49,
+      "observed_at": "2026-12-17T19:35:00+00:00"
     },
     {
       "station": "KLAR",
@@ -39,22 +34,28 @@
       "observed_at": "2026-12-17T18:53:00+00:00"
     },
     {
+      "station": "CZPC",
+      "name": "Pincher Creek Arpt, AB, CA",
+      "gust_kt": 37,
+      "observed_at": "2026-12-17T19:00:00+00:00"
+    },
+    {
       "station": "KCTB",
       "name": "Cut Bank Muni, MT, US",
       "gust_kt": 35,
       "observed_at": "2026-12-17T18:56:00+00:00"
     },
     {
-      "station": "CYQQ",
-      "name": "Comox, BC, CA",
-      "gust_kt": 33,
-      "observed_at": "2026-12-17T18:16:00+00:00"
-    },
-    {
       "station": "KSAA",
       "name": "Saratoga/Shively Fld, WY, US",
       "gust_kt": 32,
-      "observed_at": "2026-12-17T18:30:00+00:00"
+      "observed_at": "2026-12-17T19:10:00+00:00"
+    },
+    {
+      "station": "CYQQ",
+      "name": "Comox, BC, CA",
+      "gust_kt": 31,
+      "observed_at": "2026-12-17T19:00:00+00:00"
     },
     {
       "station": "KLVM",
@@ -63,10 +64,22 @@
       "observed_at": "2026-12-17T18:53:00+00:00"
     },
     {
-      "station": "CWGM",
-      "name": "Waterton Park Gate, AB, CA",
+      "station": "KDHT",
+      "name": "Dalhart Muni, TX, US",
+      "gust_kt": 31,
+      "observed_at": "2026-12-17T18:53:00+00:00"
+    },
+    {
+      "station": "KAMA",
+      "name": "Amarillo Intl Arpt, TX, US",
       "gust_kt": 30,
-      "observed_at": "2026-12-17T18:00:00+00:00"
+      "observed_at": "2026-12-17T18:53:00+00:00"
+    },
+    {
+      "station": "KCYS",
+      "name": "Cheyenne Rgnl, WY, US",
+      "gust_kt": 30,
+      "observed_at": "2026-12-17T18:53:00+00:00"
     },
     {
       "station": "KRWL",
@@ -75,104 +88,172 @@
       "observed_at": "2026-12-17T18:53:00+00:00"
     },
     {
-      "station": "KRKS",
-      "name": "Rock Springs/SW Wyoming Rgnl, WY, US",
-      "gust_kt": 26,
-      "observed_at": "2026-12-17T18:54:00+00:00"
-    },
-    {
-      "station": "CYQL",
-      "name": "Lethbridge Cnty Arpt, AB, CA",
-      "gust_kt": 26,
-      "observed_at": "2026-12-17T18:00:00+00:00"
-    },
-    {
-      "station": "KC08",
-      "name": "Westcliffe/Silver West Arpt, CO, US",
-      "gust_kt": 25,
-      "observed_at": "2026-12-17T18:55:00+00:00"
+      "station": "KTCC",
+      "name": "Tucumcari Muni, NM, US",
+      "gust_kt": 29,
+      "observed_at": "2026-12-17T19:08:00+00:00"
     }
   ],
   "alerts": [
     {
-      "station": "KCTB",
-      "name": "Cut Bank Muni, MT, US",
-      "category": "VFR",
-      "gust_kt": 35,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-17T18:56:00+00:00"
+      "station": "KAZO",
+      "name": "Kalamazoo Intl, MI, US",
+      "category": "IFR",
+      "gust_kt": 6,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-17T19:36:00+00:00"
+    },
+    {
+      "station": "KAMN",
+      "name": "Alma/Gratiot Communi, MI, US",
+      "category": "IFR",
+      "gust_kt": 3,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-17T19:36:00+00:00"
     },
     {
       "station": "K0CO",
       "name": "Berthoud Pass, CO, US",
       "category": "VFR",
-      "gust_kt": 41,
+      "gust_kt": 49,
       "visibility_mi": 10.0,
-      "observed_at": "2026-12-17T18:55:00+00:00"
+      "observed_at": "2026-12-17T19:35:00+00:00"
     },
     {
-      "station": "K3S8",
-      "name": "Grants Pass Arpt, OR, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-17T18:55:00+00:00"
-    },
-    {
-      "station": "KLLR",
-      "name": "Little River Arpt, CA, US",
+      "station": "KEKX",
+      "name": "Elizabethtown/Addington Fld, KY, US",
       "category": "IFR",
       "gust_kt": 6,
       "visibility_mi": 10.0,
-      "observed_at": "2026-12-17T18:55:00+00:00"
+      "observed_at": "2026-12-17T19:35:00+00:00"
     },
     {
-      "station": "KMFR",
-      "name": "Medford/Rogue Valley Intl, OR, US",
+      "station": "KEGV",
+      "name": "Eagle River/Union Arpt, WI, US",
+      "category": "IFR",
+      "gust_kt": 5,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KGPC",
+      "name": "Greencastle/Putnam Cnty, IN, US",
+      "category": "LIFR",
+      "gust_kt": 7,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KIMS",
+      "name": "Madison Muni, IN, US",
+      "category": "IFR",
+      "gust_kt": 5,
+      "visibility_mi": 9.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KRQB",
+      "name": "Big Rapids/Roben Hood Arpt, MI, US",
+      "category": "IFR",
+      "gust_kt": 4,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KCAD",
+      "name": "Cadillac/Wexford Cnty, MI, US",
+      "category": "IFR",
+      "gust_kt": 3,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KISQ",
+      "name": "Manistique/Schoolcraft Cnty, MI, US",
+      "category": "IFR",
+      "gust_kt": 8,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KVNC",
+      "name": "Venice Muni, FL, US",
+      "category": "IFR",
+      "gust_kt": 15,
+      "visibility_mi": 9.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KMOR",
+      "name": "Morristown/Moore Arpt, TN, US",
       "category": "IFR",
       "gust_kt": 0,
       "visibility_mi": 5.0,
-      "observed_at": "2026-12-17T18:53:00+00:00"
+      "observed_at": "2026-12-17T19:35:00+00:00"
     },
     {
-      "station": "KEPH",
-      "name": "Ephrata Muni, WA, US",
+      "station": "KTYS",
+      "name": "Knoxville/Tyson Arpt, TN, US",
       "category": "IFR",
-      "gust_kt": 7,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-17T18:53:00+00:00"
+      "gust_kt": 0,
+      "visibility_mi": 1.5,
+      "observed_at": "2026-12-17T19:35:00+00:00"
     },
     {
-      "station": "KGEG",
-      "name": "Spokane Intl, WA, US",
+      "station": "K6L4",
+      "name": "Logan Cnty, WV, US",
       "category": "LIFR",
       "gust_kt": 4,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-17T18:53:00+00:00"
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-17T19:35:00+00:00"
     },
     {
-      "station": "KLAR",
-      "name": "Laramie Rgnl, WY, US",
-      "category": "VFR",
-      "gust_kt": 38,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-17T18:53:00+00:00"
+      "station": "KVJI",
+      "name": "Abingdon/Virginia Highlands Arpt, VA, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 1.25,
+      "observed_at": "2026-12-17T19:35:00+00:00"
     },
     {
-      "station": "KDLS",
-      "name": "The Dalles Muni, OR, US",
+      "station": "KRHP",
+      "name": "Andrews/W Carolina Rgnl, NC, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KPHN",
+      "name": "Port Huron/St Clair Cnty, MI, US",
       "category": "LIFR",
-      "gust_kt": 3,
-      "visibility_mi": 5.0,
-      "observed_at": "2026-12-17T18:53:00+00:00"
+      "gust_kt": 15,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
     },
     {
-      "station": "CZPC",
-      "name": "Pincher Creek Arpt, AB, CA",
-      "category": "VFR",
-      "gust_kt": 41,
-      "visibility_mi": 9.0,
-      "observed_at": "2026-12-17T18:46:00+00:00"
+      "station": "KBAX",
+      "name": "Bad Axe/Huron Cnty, MI, US",
+      "category": "IFR",
+      "gust_kt": 7,
+      "visibility_mi": 1.75,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KOSC",
+      "name": "Wurtsmith, MI, US",
+      "category": "IFR",
+      "gust_kt": 7,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "station": "KUYF",
+      "name": "London/Madison Cnty, OH, US",
+      "category": "IFR",
+      "gust_kt": 8,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-17T19:35:00+00:00"
     }
   ],
   "trend": [
@@ -547,13 +628,19 @@
         "VFR": 145
       },
       "max_gust_kt": 41
+    },
+    {
+      "at": "2026-12-17T19:39:18.344413+00:00",
+      "stations": 1097,
+      "new_observations": 989,
+      "categories": {
+        "LIFR": 15,
+        "IFR": 55,
+        "MVFR": 127,
+        "VFR": 816
+      },
+      "max_gust_kt": 49
     }
   ],
-  "warnings": [
-    "tile 24,-125,38,-105: 502 Server Error: Bad Gateway for url: https://aviationweather.gov/api/data/metar?format=json&bbox=24%2C-125%2C38%2C-105",
-    "tile 24,-105,38,-85: 502 Server Error: Bad Gateway for url: https://aviationweather.gov/api/data/metar?format=json&bbox=24%2C-105%2C38%2C-85",
-    "tile 38,-105,50,-85: 502 Server Error: Bad Gateway for url: https://aviationweather.gov/api/data/metar?format=json&bbox=38%2C-105%2C50%2C-85",
-    "tile 24,-85,38,-66: 502 Server Error: Bad Gateway for url: https://aviationweather.gov/api/data/metar?format=json&bbox=24%2C-85%2C38%2C-66",
-    "tile 38,-85,50,-66: 502 Server Error: Bad Gateway for url: https://aviationweather.gov/api/data/metar?format=json&bbox=38%2C-85%2C50%2C-66"
-  ]
+  "warnings": []
 }
