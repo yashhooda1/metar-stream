@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20T10:42:39.748304+00:00",
+  "generated_at": "2026-12-20T16:02:41.376009+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 1073,
-    "observations_retained": 1703892,
-    "messages_ingested": 1753418,
-    "dedupe_pct": 2.8,
-    "runs": 1626
+    "stations": 1082,
+    "observations_retained": 1704335,
+    "messages_ingested": 1754500,
+    "dedupe_pct": 2.9,
+    "runs": 1627
   },
   "station_mix": {
-    "K": 985,
-    "C": 83,
-    "M": 5
+    "K": 987,
+    "C": 87,
+    "M": 8
   },
   "flight_categories": {
-    "LIFR": 22,
-    "IFR": 22,
-    "MVFR": 67,
+    "LIFR": 25,
+    "IFR": 28,
+    "MVFR": 66,
     "VFR": 876
   },
   "top_gusts": [
@@ -52,10 +52,10 @@
       "observed_at": "2026-12-20T09:53:00+00:00"
     },
     {
-      "station": "CWGD",
-      "name": "Goderich Muni, ON, CA",
-      "gust_kt": 30,
-      "observed_at": "2026-12-20T10:00:00+00:00"
+      "station": "KPEO",
+      "name": "Penn Yan Arpt, NY, US",
+      "gust_kt": 31,
+      "observed_at": "2026-12-20T15:53:00+00:00"
     },
     {
       "station": "KLAR",
@@ -70,31 +70,175 @@
       "observed_at": "2026-12-20T09:53:00+00:00"
     },
     {
+      "station": "KROC",
+      "name": "Rochester Intl Arpt, NY, US",
+      "gust_kt": 28,
+      "observed_at": "2026-12-20T15:54:00+00:00"
+    },
+    {
       "station": "KFBR",
       "name": "Fort Bridger Arpt, WY, US",
       "gust_kt": 27,
       "observed_at": "2026-12-20T10:35:00+00:00"
     },
     {
-      "station": "KERI",
-      "name": "Erie Intl, PA, US",
+      "station": "KACK",
+      "name": "Nantucket Mem Arpt, MA, US",
       "gust_kt": 26,
-      "observed_at": "2026-12-20T09:51:00+00:00"
+      "observed_at": "2026-12-20T15:53:00+00:00"
     },
     {
-      "station": "KBUF",
-      "name": "Buffalo-Niagara Intl, NY, US",
+      "station": "KLBE",
+      "name": "Latrobe/Palmer Rgnl, PA, US",
       "gust_kt": 25,
-      "observed_at": "2026-12-20T09:54:00+00:00"
-    },
-    {
-      "station": "K4S1",
-      "name": "Gold Beach Muni, OR, US",
-      "gust_kt": 24,
-      "observed_at": "2026-12-20T10:35:00+00:00"
+      "observed_at": "2026-12-20T15:47:00+00:00"
     }
   ],
   "alerts": [
+    {
+      "station": "KVAF",
+      "name": "East Breaks 643, TX, US",
+      "category": "LIFR",
+      "gust_kt": 19,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-12-20T16:00:00+00:00"
+    },
+    {
+      "station": "CYQA",
+      "name": "Muskoka Arpt, ON, CA",
+      "category": "IFR",
+      "gust_kt": 18,
+      "visibility_mi": 1.25,
+      "observed_at": "2026-12-20T15:59:00+00:00"
+    },
+    {
+      "station": "KART",
+      "name": "Watertown Intl, NY, US",
+      "category": "LIFR",
+      "gust_kt": 17,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-12-20T15:56:00+00:00"
+    },
+    {
+      "station": "KGRK",
+      "name": "Killeen-Ft Hood Rgnl, TX, US",
+      "category": "IFR",
+      "gust_kt": 3,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-20T15:55:00+00:00"
+    },
+    {
+      "station": "KDRP",
+      "name": "Colt/Delta Rgnl, AR, US",
+      "category": "LIFR",
+      "gust_kt": 10,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-20T15:55:00+00:00"
+    },
+    {
+      "station": "KHBV",
+      "name": "Hebbronville/Hogg Cnty, TX, US",
+      "category": "LIFR",
+      "gust_kt": 4,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-20T15:55:00+00:00"
+    },
+    {
+      "station": "KOGS",
+      "name": "Ogdensburg Intl, NY, US",
+      "category": "IFR",
+      "gust_kt": 4,
+      "visibility_mi": 1.5,
+      "observed_at": "2026-12-20T15:55:00+00:00"
+    },
+    {
+      "station": "KMFE",
+      "name": "McAllen/Miller Intl, TX, US",
+      "category": "IFR",
+      "gust_kt": 7,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-20T15:53:00+00:00"
+    },
+    {
+      "station": "KCOT",
+      "name": "Cotulla/LaSalle Cnty, TX, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 8.0,
+      "observed_at": "2026-12-20T15:53:00+00:00"
+    },
+    {
+      "station": "KMSS",
+      "name": "Massena Intl, NY, US",
+      "category": "IFR",
+      "gust_kt": 6,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-20T15:53:00+00:00"
+    },
+    {
+      "station": "CYOW",
+      "name": "Ottawa/Cartier Intl, ON, CA",
+      "category": "IFR",
+      "gust_kt": 16,
+      "visibility_mi": 3.0,
+      "observed_at": "2026-12-20T15:52:00+00:00"
+    },
+    {
+      "station": "CYQI",
+      "name": "Yarmouth Arpt, NS, CA",
+      "category": "IFR",
+      "gust_kt": 9,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-20T15:52:00+00:00"
+    },
+    {
+      "station": "KHDO",
+      "name": "Hondo Muni, TX, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-20T15:51:00+00:00"
+    },
+    {
+      "station": "KSLK",
+      "name": "Saranac Lake/Adirondack Rgnl, NY, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-20T15:51:00+00:00"
+    },
+    {
+      "station": "CYSB",
+      "name": "Sudbury Arpt, ON, CA",
+      "category": "IFR",
+      "gust_kt": 7,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-20T15:41:00+00:00"
+    },
+    {
+      "station": "CYYU",
+      "name": "Kapuskasing Arpt, ON, CA",
+      "category": "IFR",
+      "gust_kt": 7,
+      "visibility_mi": 6.0,
+      "observed_at": "2026-12-20T15:26:00+00:00"
+    },
+    {
+      "station": "CYGK",
+      "name": "Kingston Arpt, ON, CA",
+      "category": "LIFR",
+      "gust_kt": 16,
+      "visibility_mi": 5.0,
+      "observed_at": "2026-12-20T15:00:00+00:00"
+    },
+    {
+      "station": "CYYB",
+      "name": "North Bay/Garland Arpt, ON, CA",
+      "category": "IFR",
+      "gust_kt": 7,
+      "visibility_mi": 25.0,
+      "observed_at": "2026-12-20T15:00:00+00:00"
+    },
     {
       "station": "KPTV",
       "name": "Porterville Muni, CA, US",
@@ -110,165 +254,9 @@
       "gust_kt": 0,
       "visibility_mi": 8.0,
       "observed_at": "2026-12-20T10:41:00+00:00"
-    },
-    {
-      "station": "CYQA",
-      "name": "Muskoka Arpt, ON, CA",
-      "category": "IFR",
-      "gust_kt": 7,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-20T10:41:00+00:00"
-    },
-    {
-      "station": "KSEA",
-      "name": "Seattle-Tacoma Intl, WA, US",
-      "category": "IFR",
-      "gust_kt": 3,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-20T10:39:00+00:00"
-    },
-    {
-      "station": "KMOD",
-      "name": "Modesto/Sham Fld, CA, US",
-      "category": "LIFR",
-      "gust_kt": 6,
-      "visibility_mi": 0.75,
-      "observed_at": "2026-12-20T10:38:00+00:00"
-    },
-    {
-      "station": "KANJ",
-      "name": "Sault Ste Marie Muni, MI, US",
-      "category": "IFR",
-      "gust_kt": 18,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-12-20T10:38:00+00:00"
-    },
-    {
-      "station": "CYOW",
-      "name": "Ottawa/Cartier Intl, ON, CA",
-      "category": "IFR",
-      "gust_kt": 9,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-12-20T10:36:00+00:00"
-    },
-    {
-      "station": "K00U",
-      "name": "Hardin/Big Horn Cnty, MT, US",
-      "category": "LIFR",
-      "gust_kt": 12,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KONP",
-      "name": "Newport Muni, OR, US",
-      "category": "LIFR",
-      "gust_kt": 10,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KM46",
-      "name": "Colstrip Arpt, MT, US",
-      "category": "IFR",
-      "gust_kt": 7,
-      "visibility_mi": 8.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "K0CO",
-      "name": "Berthoud Pass, CO, US",
-      "category": "VFR",
-      "gust_kt": 35,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "K6S2",
-      "name": "Florence Muni, OR, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KBZN",
-      "name": "Bozeman/Gallatin Fld, MT, US",
-      "category": "LIFR",
-      "gust_kt": 3,
-      "visibility_mi": 0.75,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KDUB",
-      "name": "Dubois Muni, WY, US",
-      "category": "VFR",
-      "gust_kt": 35,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KLLR",
-      "name": "Little River Arpt, CA, US",
-      "category": "LIFR",
-      "gust_kt": 5,
-      "visibility_mi": 0.75,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "K7S0",
-      "name": "Ronan Arpt, MT, US",
-      "category": "LIFR",
-      "gust_kt": 4,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KEKS",
-      "name": "Ennis/Big Sky Arpt, MT, US",
-      "category": "IFR",
-      "gust_kt": 9,
-      "visibility_mi": 9.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KHRF",
-      "name": "Hamilton/Ravalli Cnty, MT, US",
-      "category": "LIFR",
-      "gust_kt": 7,
-      "visibility_mi": 1.5,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KS34",
-      "name": "Plains Arpt, MT, US",
-      "category": "IFR",
-      "gust_kt": 4,
-      "visibility_mi": 5.0,
-      "observed_at": "2026-12-20T10:35:00+00:00"
-    },
-    {
-      "station": "KDRP",
-      "name": "Colt/Delta Rgnl, AR, US",
-      "category": "LIFR",
-      "gust_kt": 7,
-      "visibility_mi": 0.5,
-      "observed_at": "2026-12-20T10:35:00+00:00"
     }
   ],
   "trend": [
-    {
-      "at": "2026-12-13T13:08:13.309054+00:00",
-      "stations": 1085,
-      "new_observations": 1085,
-      "categories": {
-        "LIFR": 36,
-        "IFR": 73,
-        "MVFR": 155,
-        "VFR": 741
-      },
-      "max_gust_kt": 51
-    },
     {
       "at": "2026-12-14T04:56:57.895107+00:00",
       "stations": 1077,
@@ -733,6 +721,18 @@
         "LIFR": 22,
         "IFR": 22,
         "MVFR": 67,
+        "VFR": 876
+      },
+      "max_gust_kt": 40
+    },
+    {
+      "at": "2026-12-20T16:02:41.376009+00:00",
+      "stations": 1082,
+      "new_observations": 443,
+      "categories": {
+        "LIFR": 25,
+        "IFR": 28,
+        "MVFR": 66,
         "VFR": 876
       },
       "max_gust_kt": 40
