@@ -108,6 +108,9 @@ def main() -> None:
         "window": {
             "from": window["a"].isoformat(),
             "to": window["b"].isoformat(),
+            # PySpark hands back naive Mac-local datetimes; astimezone() reads a
+            # naive value as local time, so this is the same instant in UTC.
+            "to_utc": window["b"].astimezone(timezone.utc).isoformat(),
         },
         "stats": {
             "stations": latest.count(),
