@@ -5,6 +5,19 @@ source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)/scripts/env.sh"
 cd "$PROJECT_DIR" || exit 1
 LOG="$PROJECT_DIR/dbt-refresh.log"
 log() { echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] $*" | tee -a "$LOG"; }
+# Step output goes only to $LOG, so on failure show its error lines and tail
+# on the terminal (and in launchd's log) instead of failing blind.
+fail() {
+    log "$*"
+    local start; start=$(grep -n "\] $STEP\$" "$LOG" | tail -1 | cut -d: -f1)
+    {
+        echo "---- errors from this run (full log: $LOG) ----"
+        tail -n +"${start:-1}" "$LOG" | grep -iE "failure in|error in|\bERROR\b|error:|traceback|got [0-9]+ results?|completed with| FAIL " | tail -n 30
+        echo "---- last 25 lines of $LOG ----"
+        tail -n 25 "$LOG"
+    } >&2
+    exit 1
+}
 
 take_lock metar-stream-dbt-refresh || { log "refresh already running, skipping"; exit 0; }
 # Silver only grows while the stream runs; with it stopped there is nothing new to model.
@@ -20,10 +33,11 @@ export PYSPARK_SUBMIT_ARGS="--packages io.delta:delta-spark_2.12:3.2.0 --conf sp
 # Everything below runs from dbt/: the Derby metastore (dbt/metastore_db) is per
 # working directory, so the catalog, dbt and the export must share it.
 cd dbt || exit 1
-log "registering source tables"
-python bootstrap_catalog.py >> "$LOG" 2>&1 || { log "bootstrap failed (has the stream written silver and gold yet?)"; exit 1; }
-log "dbt build"
-dbt build >> "$LOG" 2>&1 || { log "dbt build failed"; exit 1; }
-python export_dbt_metrics.py >> "$LOG" 2>&1 || { log "export failed"; exit 1; }
+STEP="registering source tables"; log "$STEP"
+python bootstrap_catalog.py >> "$LOG" 2>&1 || fail "bootstrap failed (has the stream written silver and gold yet?)"
+STEP="dbt build"; log "$STEP"
+dbt build >> "$LOG" 2>&1 || fail "dbt build failed"
+STEP="exporting metrics"; log "$STEP"
+python export_dbt_metrics.py >> "$LOG" 2>&1 || fail "export failed"
 log "exported docs/metar_dbt.json"
 cd .. && PUBLISH_DBT=1 ./publish.sh
