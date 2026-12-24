@@ -33,7 +33,16 @@ models:
       - name: wind_speed_kt
         description: Silver's contract already caps this at 250 kt; 150 is a tighter sanity bound.
         tests:
-          - dbt_utils.accepted_range: {min_value: 0, max_value: 150, inclusive: true}
+          # Canary, not a gate: NOAA occasionally decodes a garbled report into an
+          # absurd speed (KNYL 231457Z "31005KT#" came through as wspd 211), and
+          # one bad report should not stop the daily build. Fail only if it's systematic.
+          - dbt_utils.accepted_range:
+              min_value: 0
+              max_value: 150
+              inclusive: true
+              config:
+                warn_if: ">0"
+                error_if: ">10"
       - name: visibility_mi
         tests:
           - dbt_utils.accepted_range: {min_value: 0, max_value: 100}
