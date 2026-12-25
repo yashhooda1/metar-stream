@@ -1,286 +1,262 @@
 {
-  "generated_at": "2026-12-25T14:13:28.790260+00:00",
+  "generated_at": "2026-12-25T17:11:14.478593+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 1092,
-    "observations_retained": 1731169,
-    "messages_ingested": 1781857,
+    "stations": 1091,
+    "observations_retained": 1732260,
+    "messages_ingested": 1782948,
     "dedupe_pct": 2.8,
-    "runs": 1652
+    "runs": 1653
   },
   "station_mix": {
-    "K": 984,
+    "K": 983,
     "C": 90,
     "M": 18
   },
   "flight_categories": {
-    "LIFR": 12,
-    "IFR": 30,
-    "MVFR": 97,
-    "VFR": 867
+    "LIFR": 18,
+    "IFR": 31,
+    "MVFR": 76,
+    "VFR": 880
   },
   "top_gusts": [
     {
       "station": "KLVM",
       "name": "Livingston/Mission Fld, MT, US",
-      "gust_kt": 46,
-      "observed_at": "2026-12-25T13:53:00+00:00"
+      "gust_kt": 42,
+      "observed_at": "2026-12-25T16:53:00+00:00"
     },
     {
-      "station": "CWVU",
-      "name": "Brier Island, NS, CA",
-      "gust_kt": 41,
-      "observed_at": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "station": "CYQI",
-      "name": "Yarmouth Arpt, NS, CA",
-      "gust_kt": 40,
-      "observed_at": "2026-12-25T14:09:00+00:00"
+      "station": "KCMX",
+      "name": "Houghton Cnty Mem, MI, US",
+      "gust_kt": 42,
+      "observed_at": "2026-12-25T16:53:00+00:00"
     },
     {
       "station": "CWKK",
       "name": "Katatota Island, ON, CA",
+      "gust_kt": 39,
+      "observed_at": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "station": "KBJJ",
+      "name": "Wooster/Wayne Cnty, OH, US",
+      "gust_kt": 39,
+      "observed_at": "2026-12-25T16:56:00+00:00"
+    },
+    {
+      "station": "KMOT",
+      "name": "Minot Intl, ND, US",
       "gust_kt": 37,
-      "observed_at": "2026-12-25T14:00:00+00:00"
+      "observed_at": "2026-12-25T16:54:00+00:00"
     },
     {
-      "station": "CYZE",
-      "name": "Gore Bay/Manitoulin Arpt, ON, CA",
+      "station": "KP59",
+      "name": "Copper Harbor, MI, US",
       "gust_kt": 36,
-      "observed_at": "2026-12-25T14:09:00+00:00"
-    },
-    {
-      "station": "CYVV",
-      "name": "Wiarton Arpt, ON, CA",
-      "gust_kt": 36,
-      "observed_at": "2026-12-25T14:02:00+00:00"
-    },
-    {
-      "station": "KBEH",
-      "name": "Benton Harbor/SW Michigan Rgnl, MI, US",
-      "gust_kt": 34,
-      "observed_at": "2026-12-25T14:05:00+00:00"
-    },
-    {
-      "station": "KBIV",
-      "name": "Holland/Tulip City Arpt, MI, US",
-      "gust_kt": 33,
-      "observed_at": "2026-12-25T13:53:00+00:00"
-    },
-    {
-      "station": "CYBC",
-      "name": "Baie Comeau Arpt, QC, CA",
-      "gust_kt": 33,
-      "observed_at": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "station": "KLBE",
-      "name": "Latrobe/Palmer Rgnl, PA, US",
-      "gust_kt": 33,
-      "observed_at": "2026-12-25T13:55:00+00:00"
-    },
-    {
-      "station": "KCGE",
-      "name": "Cambridge/Dorchester Rgnl, MD, US",
-      "gust_kt": 33,
-      "observed_at": "2026-12-25T13:55:00+00:00"
-    },
-    {
-      "station": "KHZY",
-      "name": "Ashtabula/NE Ohio Rgnl, OH, US",
-      "gust_kt": 33,
-      "observed_at": "2026-12-25T13:53:00+00:00"
-    }
-  ],
-  "alerts": [
-    {
-      "station": "KBAN",
-      "name": "Bridgeport, CA, US",
-      "category": "IFR",
-      "gust_kt": null,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-25T14:11:00+00:00"
-    },
-    {
-      "station": "KCQX",
-      "name": "Chatham Muni, MA, US",
-      "category": "LIFR",
-      "gust_kt": 20,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-12-25T14:11:00+00:00"
-    },
-    {
-      "station": "KMOD",
-      "name": "Modesto/Sham Fld, CA, US",
-      "category": "IFR",
-      "gust_kt": 5,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-25T14:10:00+00:00"
-    },
-    {
-      "station": "KBUF",
-      "name": "Buffalo-Niagara Intl, NY, US",
-      "category": "LIFR",
-      "gust_kt": 30,
-      "visibility_mi": 0.75,
-      "observed_at": "2026-12-25T14:09:00+00:00"
-    },
-    {
-      "station": "KMPV",
-      "name": "Montpelier/Knapp Arpt, VT, US",
-      "category": "IFR",
-      "gust_kt": 5,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-25T14:09:00+00:00"
-    },
-    {
-      "station": "CYZE",
-      "name": "Gore Bay/Manitoulin Arpt, ON, CA",
-      "category": "MVFR",
-      "gust_kt": 36,
-      "visibility_mi": 5.0,
-      "observed_at": "2026-12-25T14:09:00+00:00"
-    },
-    {
-      "station": "CYQI",
-      "name": "Yarmouth Arpt, NS, CA",
-      "category": "IFR",
-      "gust_kt": 40,
-      "visibility_mi": 1.5,
-      "observed_at": "2026-12-25T14:09:00+00:00"
-    },
-    {
-      "station": "KUKI",
-      "name": "Ukiah Muni, CA, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-25T14:08:00+00:00"
+      "observed_at": "2026-12-25T16:51:00+00:00"
     },
     {
       "station": "KDKK",
       "name": "Dunkirk/Chautauqua Cnty, NY, US",
-      "category": "IFR",
-      "gust_kt": 32,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-25T14:08:00+00:00"
+      "gust_kt": 36,
+      "observed_at": "2026-12-25T17:03:00+00:00"
     },
     {
-      "station": "CYTS",
-      "name": "Timmins/Power Arpt, ON, CA",
-      "category": "IFR",
-      "gust_kt": 22,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-25T14:07:00+00:00"
+      "station": "KART",
+      "name": "Watertown Intl, NY, US",
+      "gust_kt": 36,
+      "observed_at": "2026-12-25T16:56:00+00:00"
     },
     {
-      "station": "KGRR",
-      "name": "Grand Rapids Intl, MI, US",
-      "category": "IFR",
-      "gust_kt": 29,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-25T14:06:00+00:00"
+      "station": "KD57",
+      "name": "Glen Ullin Rgnl, ND, US",
+      "gust_kt": 35,
+      "observed_at": "2026-12-25T16:55:00+00:00"
     },
     {
-      "station": "KBML",
-      "name": "Berlin Muni, NH, US",
-      "category": "IFR",
-      "gust_kt": 3,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-25T14:05:00+00:00"
+      "station": "KAOH",
+      "name": "Lima/Allen Cnty, OH, US",
+      "gust_kt": 35,
+      "observed_at": "2026-12-25T16:53:00+00:00"
     },
     {
-      "station": "KCAR",
-      "name": "Caribou Muni, ME, US",
-      "category": "IFR",
-      "gust_kt": 7,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-25T14:04:00+00:00"
+      "station": "KHSP",
+      "name": "Hot Springs/Ingalls Fld, VA, US",
+      "gust_kt": 34,
+      "observed_at": "2026-12-25T16:55:00+00:00"
     },
     {
-      "station": "KSTS",
-      "name": "Santa Rosa/Schulz Arpt, CA, US",
-      "category": "LIFR",
-      "gust_kt": 3,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-12-25T14:03:00+00:00"
-    },
-    {
-      "station": "KMHS",
-      "name": "Mount Shasta, CA, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-25T14:02:00+00:00"
-    },
+      "station": "CWGL",
+      "name": "Lagoon City, ON, CA",
+      "gust_kt": 34,
+      "observed_at": "2026-12-25T17:00:00+00:00"
+    }
+  ],
+  "alerts": [
     {
       "station": "CYVV",
       "name": "Wiarton Arpt, ON, CA",
       "category": "IFR",
-      "gust_kt": 36,
+      "gust_kt": 33,
       "visibility_mi": 1.25,
-      "observed_at": "2026-12-25T14:02:00+00:00"
+      "observed_at": "2026-12-25T17:11:00+00:00"
+    },
+    {
+      "station": "CYZE",
+      "name": "Gore Bay/Manitoulin Arpt, ON, CA",
+      "category": "LIFR",
+      "gust_kt": 28,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-25T17:10:00+00:00"
+    },
+    {
+      "station": "KLGD",
+      "name": "La Grande/Union Cnty, OR, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 1.25,
+      "observed_at": "2026-12-25T17:09:00+00:00"
+    },
+    {
+      "station": "KFVE",
+      "name": "Frenchville/N Aroostook Rgnl, ME, US",
+      "category": "IFR",
+      "gust_kt": 19,
+      "visibility_mi": 1.5,
+      "observed_at": "2026-12-25T17:09:00+00:00"
+    },
+    {
+      "station": "KPRB",
+      "name": "Paso Robles Muni, CA, US",
+      "category": "IFR",
+      "gust_kt": 4,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-25T17:08:00+00:00"
+    },
+    {
+      "station": "CYMT",
+      "name": "Chibougamau Arpt, QC, CA",
+      "category": "LIFR",
+      "gust_kt": 28,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-25T17:08:00+00:00"
+    },
+    {
+      "station": "KSLK",
+      "name": "Saranac Lake/Adirondack Rgnl, NY, US",
+      "category": "LIFR",
+      "gust_kt": 6,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-25T17:08:00+00:00"
+    },
+    {
+      "station": "CYFC",
+      "name": "Fredericton Intl, NB, CA",
+      "category": "IFR",
+      "gust_kt": 23,
+      "visibility_mi": 8.0,
+      "observed_at": "2026-12-25T17:08:00+00:00"
+    },
+    {
+      "station": "KONO",
+      "name": "Ontario Muni, OR, US",
+      "category": "IFR",
+      "gust_kt": 3,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-25T17:07:00+00:00"
+    },
+    {
+      "station": "CYVO",
+      "name": "Val D'Or Arpt, QC, CA",
+      "category": "IFR",
+      "gust_kt": 29,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-25T17:07:00+00:00"
+    },
+    {
+      "station": "KNLC",
+      "name": "Lemoore , CA, US",
+      "category": "IFR",
+      "gust_kt": 7,
+      "visibility_mi": 1.75,
+      "observed_at": "2026-12-25T17:06:00+00:00"
+    },
+    {
+      "station": "KMYL",
+      "name": "McCall Muni, ID, US",
+      "category": "LIFR",
+      "gust_kt": 3,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-25T17:06:00+00:00"
+    },
+    {
+      "station": "KLEB",
+      "name": "Lebanon Muni, NH, US",
+      "category": "IFR",
+      "gust_kt": 5,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-25T17:05:00+00:00"
+    },
+    {
+      "station": "KBOI",
+      "name": "Boise Arpt, ID, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 9.0,
+      "observed_at": "2026-12-25T17:03:00+00:00"
+    },
+    {
+      "station": "KDKK",
+      "name": "Dunkirk/Chautauqua Cnty, NY, US",
+      "category": "LIFR",
+      "gust_kt": 36,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-25T17:03:00+00:00"
+    },
+    {
+      "station": "KBUF",
+      "name": "Buffalo-Niagara Intl, NY, US",
+      "category": "IFR",
+      "gust_kt": 30,
+      "visibility_mi": 1.75,
+      "observed_at": "2026-12-25T17:02:00+00:00"
+    },
+    {
+      "station": "KAUG",
+      "name": "Augusta/State Arpt, ME, US",
+      "category": "IFR",
+      "gust_kt": 16,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-25T17:01:00+00:00"
     },
     {
       "station": "CWKK",
       "name": "Katatota Island, ON, CA",
       "category": null,
-      "gust_kt": 37,
+      "gust_kt": 39,
       "visibility_mi": null,
-      "observed_at": "2026-12-25T14:00:00+00:00"
+      "observed_at": "2026-12-25T17:00:00+00:00"
     },
     {
-      "station": "CWVU",
-      "name": "Brier Island, NS, CA",
-      "category": null,
-      "gust_kt": 41,
-      "visibility_mi": null,
-      "observed_at": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "station": "CYSC",
-      "name": "Sherbrooke Arpt, QC, CA",
-      "category": "IFR",
-      "gust_kt": 5,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "station": "CYXU",
-      "name": "London Intl, ON, CA",
-      "category": "IFR",
+      "station": "CYQI",
+      "name": "Yarmouth Arpt, NS, CA",
+      "category": "LIFR",
       "gust_kt": 28,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-12-25T14:00:00+00:00"
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "station": "CYLD",
+      "name": "Chapleau Arpt, ON, CA",
+      "category": "LIFR",
+      "gust_kt": 21,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-12-25T17:00:00+00:00"
     }
   ],
   "trend": [
-    {
-      "at": "2026-12-18T14:47:00.139817+00:00",
-      "stations": 1098,
-      "new_observations": 1098,
-      "categories": {
-        "LIFR": 27,
-        "IFR": 36,
-        "MVFR": 98,
-        "VFR": 860
-      },
-      "max_gust_kt": 55
-    },
-    {
-      "at": "2026-12-18T16:44:45.265053+00:00",
-      "stations": 1098,
-      "new_observations": 1098,
-      "categories": {
-        "LIFR": 15,
-        "IFR": 30,
-        "MVFR": 117,
-        "VFR": 856
-      },
-      "max_gust_kt": 45
-    },
     {
       "at": "2026-12-18T21:02:27.367632+00:00",
       "stations": 1098,
@@ -736,6 +712,18 @@
         "VFR": 867
       },
       "max_gust_kt": 46
+    },
+    {
+      "at": "2026-12-25T17:11:14.478593+00:00",
+      "stations": 1091,
+      "new_observations": 1091,
+      "categories": {
+        "LIFR": 18,
+        "IFR": 31,
+        "MVFR": 76,
+        "VFR": 880
+      },
+      "max_gust_kt": 42
     }
   ],
   "warnings": []
