@@ -1,274 +1,262 @@
 {
-  "generated_at": "2026-12-26T19:25:25.310627+00:00",
+  "generated_at": "2026-12-26T20:45:00.461571+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 1092,
-    "observations_retained": 1738074,
-    "messages_ingested": 1789463,
+    "stations": 1091,
+    "observations_retained": 1739165,
+    "messages_ingested": 1790554,
     "dedupe_pct": 2.9,
-    "runs": 1659
+    "runs": 1660
   },
   "station_mix": {
-    "K": 985,
+    "K": 983,
     "C": 90,
-    "M": 17
+    "M": 18
   },
   "flight_categories": {
-    "LIFR": 4,
+    "LIFR": 9,
     "IFR": 12,
-    "MVFR": 46,
-    "VFR": 949
+    "MVFR": 34,
+    "VFR": 955
   },
   "top_gusts": [
     {
+      "station": "KLVM",
+      "name": "Livingston/Mission Fld, MT, US",
+      "gust_kt": 44,
+      "observed_at": "2026-12-26T19:53:00+00:00"
+    },
+    {
+      "station": "KCSM",
+      "name": "Clinton/Sherman Arpt, OK, US",
+      "gust_kt": 44,
+      "observed_at": "2026-12-26T19:53:00+00:00"
+    },
+    {
       "station": "KDHT",
       "name": "Dalhart Muni, TX, US",
-      "gust_kt": 54,
-      "observed_at": "2026-12-26T18:53:00+00:00"
-    },
-    {
-      "station": "KLGD",
-      "name": "La Grande/Union Cnty, OR, US",
-      "gust_kt": 43,
-      "observed_at": "2026-12-26T18:56:00+00:00"
-    },
-    {
-      "station": "KCDS",
-      "name": "Childress Muni, TX, US",
-      "gust_kt": 43,
-      "observed_at": "2026-12-26T18:53:00+00:00"
-    },
-    {
-      "station": "KLBB",
-      "name": "Lubbock Intl Arpt, TX, US",
-      "gust_kt": 43,
-      "observed_at": "2026-12-26T18:53:00+00:00"
-    },
-    {
-      "station": "KSJT",
-      "name": "San Angelo/Mathis Fld, TX, US",
-      "gust_kt": 42,
-      "observed_at": "2026-12-26T18:51:00+00:00"
-    },
-    {
-      "station": "KPVW",
-      "name": "Plainview/Hale Cnty, TX, US",
       "gust_kt": 41,
-      "observed_at": "2026-12-26T19:15:00+00:00"
-    },
-    {
-      "station": "KGCD",
-      "name": "John Day/Grant Cnty, OR, US",
-      "gust_kt": 39,
-      "observed_at": "2026-12-26T19:15:00+00:00"
-    },
-    {
-      "station": "KALW",
-      "name": "Walla Walla Rgnl, WA, US",
-      "gust_kt": 39,
-      "observed_at": "2026-12-26T18:53:00+00:00"
+      "observed_at": "2026-12-26T19:53:00+00:00"
     },
     {
       "station": "KBGD",
       "name": "Borger/Hutchinson Cnty, TX, US",
-      "gust_kt": 39,
-      "observed_at": "2026-12-26T18:51:00+00:00"
-    },
-    {
-      "station": "CWKK",
-      "name": "Katatota Island, ON, CA",
-      "gust_kt": 39,
-      "observed_at": "2026-12-26T19:00:00+00:00"
-    },
-    {
-      "station": "KSFO",
-      "name": "San Francisco Intl, CA, US",
-      "gust_kt": 38,
-      "observed_at": "2026-12-26T18:56:00+00:00"
-    },
-    {
-      "station": "KMUO",
-      "name": "Mountain Home AFB, ID, US",
-      "gust_kt": 38,
-      "observed_at": "2026-12-26T18:55:00+00:00"
-    }
-  ],
-  "alerts": [
-    {
-      "station": "KTVL",
-      "name": "Lake Tahoe Arpt, CA, US",
-      "category": "IFR",
-      "gust_kt": 30,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-12-26T19:21:00+00:00"
-    },
-    {
-      "station": "KBLU",
-      "name": "Blue Canyon/Nyack Arpt, CA, US",
-      "category": "LIFR",
-      "gust_kt": 30,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-26T19:19:00+00:00"
-    },
-    {
-      "station": "MYSM",
-      "name": "Cockburn Town Arpt, , BS",
-      "category": "IFR",
-      "gust_kt": 26,
-      "visibility_mi": 1.49,
-      "observed_at": "2026-12-26T19:19:00+00:00"
-    },
-    {
-      "station": "KAST",
-      "name": "Astoria Rgnl, OR, US",
-      "category": "MVFR",
-      "gust_kt": 35,
-      "visibility_mi": 3.0,
-      "observed_at": "2026-12-26T19:16:00+00:00"
+      "gust_kt": 41,
+      "observed_at": "2026-12-26T19:51:00+00:00"
     },
     {
       "station": "KUIL",
       "name": "Quillayute State Arpt, WA, US",
-      "category": "IFR",
-      "gust_kt": 20,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-26T19:16:00+00:00"
+      "gust_kt": 40,
+      "observed_at": "2026-12-26T20:23:00+00:00"
     },
     {
-      "station": "KO05",
-      "name": "Chester/Rogers Fld, CA, US",
-      "category": "LIFR",
-      "gust_kt": null,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-12-26T19:15:00+00:00"
+      "station": "KLGD",
+      "name": "La Grande/Union Cnty, OR, US",
+      "gust_kt": 40,
+      "observed_at": "2026-12-26T19:56:00+00:00"
     },
     {
-      "station": "K4S1",
-      "name": "Gold Beach Muni, OR, US",
-      "category": "IFR",
-      "gust_kt": 22,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-26T19:15:00+00:00"
+      "station": "KALW",
+      "name": "Walla Walla Rgnl, WA, US",
+      "gust_kt": 40,
+      "observed_at": "2026-12-26T19:53:00+00:00"
     },
     {
-      "station": "KS52",
-      "name": "Methow Valley State Arpt, WA, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 0.75,
-      "observed_at": "2026-12-26T19:15:00+00:00"
-    },
-    {
-      "station": "KSVE",
-      "name": "Susanville Muni, CA, US",
-      "category": "IFR",
-      "gust_kt": 8,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-26T19:15:00+00:00"
-    },
-    {
-      "station": "KGCD",
-      "name": "John Day/Grant Cnty, OR, US",
-      "category": "VFR",
+      "station": "KMUO",
+      "name": "Mountain Home AFB, ID, US",
       "gust_kt": 39,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
+      "observed_at": "2026-12-26T19:55:00+00:00"
     },
     {
-      "station": "KSZT",
-      "name": "Sandpoint Arpt, ID, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
+      "station": "KLBB",
+      "name": "Lubbock Intl Arpt, TX, US",
+      "gust_kt": 39,
+      "observed_at": "2026-12-26T19:53:00+00:00"
     },
     {
-      "station": "KHRX",
-      "name": "Hereford Muni, TX, US",
-      "category": "VFR",
-      "gust_kt": 36,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
-    },
-    {
-      "station": "KLLN",
-      "name": "Levelland Muni, TX, US",
-      "category": "VFR",
-      "gust_kt": 35,
-      "visibility_mi": 8.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
-    },
-    {
-      "station": "KHHF",
-      "name": "Canadian/Hemphill Cnty, TX, US",
-      "category": "VFR",
-      "gust_kt": 35,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
-    },
-    {
-      "station": "KLUV",
-      "name": "Lamesa Muni, TX, US",
-      "category": "MVFR",
-      "gust_kt": 36,
-      "visibility_mi": 5.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
-    },
-    {
-      "station": "K3K3",
-      "name": "Syracuse/Hamilton Cnty, KS, US",
-      "category": "VFR",
+      "station": "KAMA",
+      "name": "Amarillo Intl Arpt, TX, US",
       "gust_kt": 38,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
+      "observed_at": "2026-12-26T19:53:00+00:00"
     },
     {
-      "station": "KE41",
-      "name": "Big Lake/Reagan Cnty, TX, US",
-      "category": "VFR",
+      "station": "KPDT",
+      "name": "Pendleton/E Oregon Rgnl, OR, US",
       "gust_kt": 37,
-      "visibility_mi": 7.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
+      "observed_at": "2026-12-26T19:53:00+00:00"
     },
     {
-      "station": "KPVW",
-      "name": "Plainview/Hale Cnty, TX, US",
-      "category": "VFR",
-      "gust_kt": 41,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-26T19:15:00+00:00"
+      "station": "KCDS",
+      "name": "Childress Muni, TX, US",
+      "gust_kt": 37,
+      "observed_at": "2026-12-26T19:53:00+00:00"
+    }
+  ],
+  "alerts": [
+    {
+      "station": "KMYL",
+      "name": "McCall Muni, ID, US",
+      "category": "LIFR",
+      "gust_kt": 19,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-12-26T20:40:00+00:00"
     },
     {
-      "station": "KOVE",
-      "name": "Oroville Muni, CA, US",
-      "category": "IFR",
-      "gust_kt": 13,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-26T19:13:00+00:00"
+      "station": "KEAT",
+      "name": "Wenatchee/Pangborn Mem, WA, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-12-26T20:40:00+00:00"
     },
     {
       "station": "KBAB",
       "name": "Beale AFB, CA, US",
       "category": "IFR",
-      "gust_kt": 31,
+      "gust_kt": 8,
+      "visibility_mi": 1.63,
+      "observed_at": "2026-12-26T20:40:00+00:00"
+    },
+    {
+      "station": "KOMK",
+      "name": "Omak Arpt, WA, US",
+      "category": "LIFR",
+      "gust_kt": 3,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-26T20:38:00+00:00"
+    },
+    {
+      "station": "KGCD",
+      "name": "John Day/Grant Cnty, OR, US",
+      "category": "VFR",
+      "gust_kt": 35,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-26T20:35:00+00:00"
+    },
+    {
+      "station": "KS52",
+      "name": "Methow Valley State Arpt, WA, US",
+      "category": "IFR",
+      "gust_kt": null,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-26T20:35:00+00:00"
+    },
+    {
+      "station": "K3S8",
+      "name": "Grants Pass Arpt, OR, US",
+      "category": "IFR",
+      "gust_kt": 4,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-26T20:35:00+00:00"
+    },
+    {
+      "station": "KSVE",
+      "name": "Susanville Muni, CA, US",
+      "category": "IFR",
+      "gust_kt": 4,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-26T20:35:00+00:00"
+    },
+    {
+      "station": "KPVF",
+      "name": "Placerville Arpt, CA, US",
+      "category": "IFR",
+      "gust_kt": null,
       "visibility_mi": 1.75,
-      "observed_at": "2026-12-26T19:12:00+00:00"
+      "observed_at": "2026-12-26T20:35:00+00:00"
+    },
+    {
+      "station": "KO05",
+      "name": "Chester/Rogers Fld, CA, US",
+      "category": "LIFR",
+      "gust_kt": 5,
+      "visibility_mi": 1.75,
+      "observed_at": "2026-12-26T20:35:00+00:00"
+    },
+    {
+      "station": "K4S1",
+      "name": "Gold Beach Muni, OR, US",
+      "category": "IFR",
+      "gust_kt": 18,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-26T20:35:00+00:00"
+    },
+    {
+      "station": "KTQK",
+      "name": "Scott City Muni, KS, US",
+      "category": "VFR",
+      "gust_kt": 36,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-26T20:35:00+00:00"
+    },
+    {
+      "station": "KOVE",
+      "name": "Oroville Muni, CA, US",
+      "category": "IFR",
+      "gust_kt": 31,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-26T20:33:00+00:00"
+    },
+    {
+      "station": "KBAN",
+      "name": "Bridgeport, CA, US",
+      "category": "LIFR",
+      "gust_kt": null,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-12-26T20:30:00+00:00"
+    },
+    {
+      "station": "KEKS",
+      "name": "Ennis/Big Sky Arpt, MT, US",
+      "category": "VFR",
+      "gust_kt": 35,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-26T20:30:00+00:00"
+    },
+    {
+      "station": "KOLM",
+      "name": "Olympia Rgnl, WA, US",
+      "category": "IFR",
+      "gust_kt": 11,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-26T20:27:00+00:00"
+    },
+    {
+      "station": "KSUU",
+      "name": "Fairfield/Travis AFB, CA, US",
+      "category": "IFR",
+      "gust_kt": 12,
+      "visibility_mi": 2.25,
+      "observed_at": "2026-12-26T20:25:00+00:00"
+    },
+    {
+      "station": "KUIL",
+      "name": "Quillayute State Arpt, WA, US",
+      "category": "VFR",
+      "gust_kt": 40,
+      "visibility_mi": 6.0,
+      "observed_at": "2026-12-26T20:23:00+00:00"
+    },
+    {
+      "station": "KBLU",
+      "name": "Blue Canyon/Nyack Arpt, CA, US",
+      "category": "LIFR",
+      "gust_kt": 25,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-26T20:21:00+00:00"
+    },
+    {
+      "station": "KEHA",
+      "name": "Elkhart/Morton Cnty, KS, US",
+      "category": "VFR",
+      "gust_kt": 35,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-26T20:15:00+00:00"
     }
   ],
   "trend": [
-    {
-      "at": "2026-12-19T20:11:14.661781+00:00",
-      "stations": 1105,
-      "new_observations": 1105,
-      "categories": {
-        "LIFR": 12,
-        "IFR": 23,
-        "MVFR": 68,
-        "VFR": 922
-      },
-      "max_gust_kt": 39
-    },
     {
       "at": "2026-12-19T23:49:03.453088+00:00",
       "stations": 1097,
@@ -712,6 +700,18 @@
         "VFR": 949
       },
       "max_gust_kt": 54
+    },
+    {
+      "at": "2026-12-26T20:45:00.461571+00:00",
+      "stations": 1091,
+      "new_observations": 1091,
+      "categories": {
+        "LIFR": 9,
+        "IFR": 12,
+        "MVFR": 34,
+        "VFR": 955
+      },
+      "max_gust_kt": 44
     }
   ],
   "warnings": []
