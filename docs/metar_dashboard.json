@@ -1,73 +1,73 @@
 {
-  "generated_at": "2026-12-27T23:02:57.002120+00:00",
+  "generated_at": "2026-12-27T23:40:31.120924+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 1093,
-    "observations_retained": 1746148,
-    "messages_ingested": 1797980,
+    "stations": 1092,
+    "observations_retained": 1746873,
+    "messages_ingested": 1799072,
     "dedupe_pct": 2.9,
-    "runs": 1667
+    "runs": 1668
   },
   "station_mix": {
-    "K": 985,
+    "K": 984,
     "C": 90,
     "M": 18
   },
   "flight_categories": {
-    "LIFR": 21,
-    "IFR": 34,
-    "MVFR": 75,
-    "VFR": 882
+    "LIFR": 23,
+    "IFR": 39,
+    "MVFR": 73,
+    "VFR": 874
   },
   "top_gusts": [
     {
-      "station": "CYQL",
-      "name": "Lethbridge Cnty Arpt, AB, CA",
-      "gust_kt": 41,
-      "observed_at": "2026-12-27T22:00:00+00:00"
-    },
-    {
       "station": "CYQQ",
       "name": "Comox, BC, CA",
-      "gust_kt": 39,
-      "observed_at": "2026-12-27T22:32:00+00:00"
+      "gust_kt": 38,
+      "observed_at": "2026-12-27T23:00:00+00:00"
+    },
+    {
+      "station": "KCOS",
+      "name": "Colorado Spring Arpt, CO, US",
+      "gust_kt": 38,
+      "observed_at": "2026-12-27T22:54:00+00:00"
     },
     {
       "station": "K4V1",
       "name": "Walsenburg/Spanish Peaks Arfld, CO, US",
-      "gust_kt": 38,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "gust_kt": 37,
+      "observed_at": "2026-12-27T23:35:00+00:00"
     },
     {
-      "station": "KBFF",
-      "name": "Scottsbluff/Western Nebraska Rgnl, NE, US",
-      "gust_kt": 34,
-      "observed_at": "2026-12-27T16:53:00+00:00"
+      "station": "KCYS",
+      "name": "Cheyenne Rgnl, WY, US",
+      "gust_kt": 36,
+      "observed_at": "2026-12-27T22:53:00+00:00"
     },
     {
-      "station": "KDUB",
-      "name": "Dubois Muni, WY, US",
+      "station": "CYQL",
+      "name": "Lethbridge Cnty Arpt, AB, CA",
+      "gust_kt": 33,
+      "observed_at": "2026-12-27T23:00:00+00:00"
+    },
+    {
+      "station": "KDEN",
+      "name": "Denver Intl, CO, US",
       "gust_kt": 32,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "observed_at": "2026-12-27T22:53:00+00:00"
+    },
+    {
+      "station": "KMYR",
+      "name": "Myrtle Beach Intl, SC, US",
+      "gust_kt": 32,
+      "observed_at": "2026-12-27T23:36:00+00:00"
     },
     {
       "station": "KLVM",
       "name": "Livingston/Mission Fld, MT, US",
       "gust_kt": 31,
       "observed_at": "2026-12-27T22:53:00+00:00"
-    },
-    {
-      "station": "KSAA",
-      "name": "Saratoga/Shively Fld, WY, US",
-      "gust_kt": 31,
-      "observed_at": "2026-12-27T22:50:00+00:00"
-    },
-    {
-      "station": "KNUW",
-      "name": "Whidbey Island, WA, US",
-      "gust_kt": 31,
-      "observed_at": "2026-12-27T21:53:00+00:00"
     },
     {
       "station": "KDHT",
@@ -82,58 +82,42 @@
       "observed_at": "2026-12-27T22:51:00+00:00"
     },
     {
-      "station": "KRWL",
-      "name": "Rawlins Muni, WY, US",
-      "gust_kt": 29,
+      "station": "KPUB",
+      "name": "Pueblo Mem Arpt, CO, US",
+      "gust_kt": 30,
       "observed_at": "2026-12-27T22:53:00+00:00"
     },
     {
-      "station": "CWGM",
-      "name": "Waterton Park Gate, AB, CA",
-      "gust_kt": 29,
-      "observed_at": "2026-12-27T22:00:00+00:00"
+      "station": "KCDR",
+      "name": "Chadron Muni, NE, US",
+      "gust_kt": 30,
+      "observed_at": "2026-12-27T22:53:00+00:00"
     }
   ],
   "alerts": [
     {
-      "station": "KHKY",
-      "name": "Hickory Rgnl, NC, US",
+      "station": "KBKW",
+      "name": "Beckley/Raleigh Cnty, WV, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-27T23:37:00+00:00"
+    },
+    {
+      "station": "KFAY",
+      "name": "Fayetteville Rgnl, NC, US",
       "category": "IFR",
-      "gust_kt": 4,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-27T22:59:00+00:00"
+      "gust_kt": 28,
+      "visibility_mi": 1.75,
+      "observed_at": "2026-12-27T23:37:00+00:00"
     },
     {
-      "station": "KATL",
-      "name": "Atlanta/Hartsfield-Jackson Intl, GA, US",
-      "category": "LIFR",
-      "gust_kt": 5,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-27T22:59:00+00:00"
-    },
-    {
-      "station": "KSMP",
-      "name": "Stampede Pass, WA, US",
-      "category": "LIFR",
-      "gust_kt": null,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-12-27T22:56:00+00:00"
-    },
-    {
-      "station": "KSOP",
-      "name": "Southern Pines/Moore Cnty, NC, US",
-      "category": "LIFR",
-      "gust_kt": 20,
+      "station": "KMYR",
+      "name": "Myrtle Beach Intl, SC, US",
+      "category": "IFR",
+      "gust_kt": 32,
       "visibility_mi": 5.0,
-      "observed_at": "2026-12-27T22:56:00+00:00"
-    },
-    {
-      "station": "KUDG",
-      "name": "Darlington Cnty, SC, US",
-      "category": "IFR",
-      "gust_kt": 24,
-      "visibility_mi": 4.0,
-      "observed_at": "2026-12-27T22:56:00+00:00"
+      "observed_at": "2026-12-27T23:36:00+00:00"
     },
     {
       "station": "KO05",
@@ -141,134 +125,138 @@
       "category": "LIFR",
       "gust_kt": 0,
       "visibility_mi": 0.25,
-      "observed_at": "2026-12-27T22:55:00+00:00"
-    },
-    {
-      "station": "KEAT",
-      "name": "Wenatchee/Pangborn Mem, WA, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 7.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
-    },
-    {
-      "station": "KGDA",
-      "name": "Marion/Crittenden Cnty, KY, US",
-      "category": "IFR",
-      "gust_kt": 6,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "observed_at": "2026-12-27T23:35:00+00:00"
     },
     {
       "station": "K4V1",
       "name": "Walsenburg/Spanish Peaks Arfld, CO, US",
       "category": "VFR",
-      "gust_kt": 38,
+      "gust_kt": 37,
       "visibility_mi": 10.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "observed_at": "2026-12-27T23:35:00+00:00"
     },
     {
-      "station": "KSRB",
-      "name": "Sparta/Upper Cumberland Rgnl, TN, US",
-      "category": "IFR",
-      "gust_kt": 5,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
-    },
-    {
-      "station": "KTHA",
-      "name": "Tullahoma Rgnl, TN, US",
-      "category": "IFR",
-      "gust_kt": 9,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
-    },
-    {
-      "station": "KGGE",
-      "name": "Georgetown Cnty, SC, US",
-      "category": "IFR",
-      "gust_kt": 23,
-      "visibility_mi": 7.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
-    },
-    {
-      "station": "KPSK",
-      "name": "Dublin/New River Valley Arpt, VA, US",
+      "station": "KPBH",
+      "name": "Phillips/Price Cnty, WI, US",
       "category": "LIFR",
-      "gust_kt": 5,
+      "gust_kt": 0,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KMWK",
+      "name": "Mt Airy/Surry Cnty, NC, US",
+      "category": "LIFR",
+      "gust_kt": 3,
       "visibility_mi": 0.75,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "observed_at": "2026-12-27T23:35:00+00:00"
     },
     {
-      "station": "KGEV",
-      "name": "Jefferson/Ashe Cnty, NC, US",
-      "category": "LIFR",
-      "gust_kt": 5,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-27T22:55:00+00:00"
-    },
-    {
-      "station": "KHQU",
-      "name": "Thomson/McDuffie Cnty, GA, US",
-      "category": "LIFR",
-      "gust_kt": 5,
-      "visibility_mi": 7.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
-    },
-    {
-      "station": "K24J",
-      "name": "Live Oak/Suwannee Cnty, FL, US",
+      "station": "KVJI",
+      "name": "Abingdon/Virginia Highlands Arpt, VA, US",
       "category": "IFR",
       "gust_kt": 0,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "K49A",
+      "name": "Ellijay/Gilmer Cnty, GA, US",
+      "category": "LIFR",
+      "gust_kt": 5,
+      "visibility_mi": 6.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
     },
     {
       "station": "KFPY",
       "name": "Perry-Foley Arpt, FL, US",
       "category": "IFR",
-      "gust_kt": 3,
+      "gust_kt": 9,
       "visibility_mi": 10.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KPSK",
+      "name": "Dublin/New River Valley Arpt, VA, US",
+      "category": "LIFR",
+      "gust_kt": 4,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KGGE",
+      "name": "Georgetown Cnty, SC, US",
+      "category": "IFR",
+      "gust_kt": 25,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KCPC",
+      "name": "Whiteville/Columbus Cnty, NC, US",
+      "category": "IFR",
+      "gust_kt": 19,
+      "visibility_mi": 9.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KCTY",
+      "name": "Cross City Arpt, FL, US",
+      "category": "LIFR",
+      "gust_kt": 4,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KVDI",
+      "name": "Vidalia Rgnl, GA, US",
+      "category": "LIFR",
+      "gust_kt": 6,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KHOE",
+      "name": "Homerville Arpt, GA, US",
+      "category": "IFR",
+      "gust_kt": 7,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
     },
     {
       "station": "KHLX",
       "name": "Hillsville/Twin Cnty, VA, US",
       "category": "IFR",
-      "gust_kt": 5,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "gust_kt": 3,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KTBR",
+      "name": "Statesboro Muni, GA, US",
+      "category": "LIFR",
+      "gust_kt": 6,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
+    },
+    {
+      "station": "KSJS",
+      "name": "Prestonburg/Big Sandy Rgnl, KY, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
     },
     {
       "station": "KEBA",
       "name": "Elberton/Patz Fld, GA, US",
       "category": "IFR",
       "gust_kt": 3,
-      "visibility_mi": 7.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
-    },
-    {
-      "station": "KCPC",
-      "name": "Whiteville/Columbus Cnty, NC, US",
-      "category": "IFR",
-      "gust_kt": 14,
-      "visibility_mi": 9.0,
-      "observed_at": "2026-12-27T22:55:00+00:00"
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-27T23:35:00+00:00"
     }
   ],
   "trend": [
-    {
-      "at": "2026-12-20T23:20:53.174696+00:00",
-      "stations": 1107,
-      "new_observations": 1107,
-      "categories": {
-        "LIFR": 24,
-        "IFR": 32,
-        "MVFR": 64,
-        "VFR": 904
-      },
-      "max_gust_kt": 58
-    },
     {
       "at": "2026-12-21T05:14:42.548088+00:00",
       "stations": 1077,
@@ -724,6 +712,18 @@
         "VFR": 882
       },
       "max_gust_kt": 41
+    },
+    {
+      "at": "2026-12-27T23:40:31.120924+00:00",
+      "stations": 1092,
+      "new_observations": 725,
+      "categories": {
+        "LIFR": 23,
+        "IFR": 39,
+        "MVFR": 73,
+        "VFR": 874
+      },
+      "max_gust_kt": 38
     }
   ],
   "warnings": []
