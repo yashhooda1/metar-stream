@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-28T13:15:13.875226+00:00",
+  "generated_at": "2026-12-28T13:19:11.091704+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 1087,
-    "observations_retained": 1748852,
-    "messages_ingested": 1801235,
+    "stations": 1080,
+    "observations_retained": 1749225,
+    "messages_ingested": 1802315,
     "dedupe_pct": 2.9,
-    "runs": 1670
+    "runs": 1671
   },
   "station_mix": {
-    "K": 987,
-    "C": 88,
+    "K": 979,
+    "C": 89,
     "M": 12
   },
   "flight_categories": {
-    "LIFR": 37,
-    "IFR": 58,
-    "MVFR": 142,
-    "VFR": 763
+    "LIFR": 46,
+    "IFR": 54,
+    "MVFR": 145,
+    "VFR": 750
   },
   "top_gusts": [
     {
@@ -28,16 +28,16 @@
       "observed_at": "2026-12-28T13:08:00+00:00"
     },
     {
-      "station": "KWWD",
-      "name": "Wildwood/Cape May Cnty, NJ, US",
+      "station": "KCEC",
+      "name": "Crescent City/McNama, CA, US",
       "gust_kt": 49,
-      "observed_at": "2026-12-28T12:40:00+00:00"
+      "observed_at": "2026-12-28T12:56:00+00:00"
     },
     {
-      "station": "KLGD",
-      "name": "La Grande/Union Cnty, OR, US",
-      "gust_kt": 47,
-      "observed_at": "2026-12-28T05:56:00+00:00"
+      "station": "KGED",
+      "name": "Georgetown/Sussex Cnty, DE, US",
+      "gust_kt": 48,
+      "observed_at": "2026-12-28T13:15:00+00:00"
     },
     {
       "station": "KNYG",
@@ -52,16 +52,28 @@
       "observed_at": "2026-12-28T12:54:00+00:00"
     },
     {
+      "station": "KPHL",
+      "name": "Philadelphia Intl, PA, US",
+      "gust_kt": 44,
+      "observed_at": "2026-12-28T13:14:00+00:00"
+    },
+    {
       "station": "KLVM",
       "name": "Livingston/Mission Fld, MT, US",
       "gust_kt": 43,
-      "observed_at": "2026-12-28T05:53:00+00:00"
+      "observed_at": "2026-12-28T12:53:00+00:00"
     },
     {
-      "station": "KPHL",
-      "name": "Philadelphia Intl, PA, US",
-      "gust_kt": 43,
-      "observed_at": "2026-12-28T13:07:00+00:00"
+      "station": "KSIY",
+      "name": "Montague/Siskiyou Cnty, CA, US",
+      "gust_kt": 42,
+      "observed_at": "2026-12-28T12:53:00+00:00"
+    },
+    {
+      "station": "KWWD",
+      "name": "Wildwood/Cape May Cnty, NJ, US",
+      "gust_kt": 42,
+      "observed_at": "2026-12-28T13:17:00+00:00"
     },
     {
       "station": "KMIV",
@@ -76,25 +88,133 @@
       "observed_at": "2026-12-28T12:52:00+00:00"
     },
     {
-      "station": "CYQQ",
-      "name": "Comox, BC, CA",
-      "gust_kt": 39,
-      "observed_at": "2026-12-28T05:00:00+00:00"
-    },
-    {
       "station": "KTTN",
       "name": "Trenton/Mercer Arpt, NJ, US",
-      "gust_kt": 39,
-      "observed_at": "2026-12-28T12:53:00+00:00"
-    },
-    {
-      "station": "KFOK",
-      "name": "Westhampton/Gabreski Arpt, NY, US",
       "gust_kt": 39,
       "observed_at": "2026-12-28T12:53:00+00:00"
     }
   ],
   "alerts": [
+    {
+      "station": "KPTN",
+      "name": "Patterson/Williams Mem, LA, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-28T13:17:00+00:00"
+    },
+    {
+      "station": "KWWD",
+      "name": "Wildwood/Cape May Cnty, NJ, US",
+      "category": "IFR",
+      "gust_kt": 42,
+      "visibility_mi": 2.0,
+      "observed_at": "2026-12-28T13:17:00+00:00"
+    },
+    {
+      "station": "KPRB",
+      "name": "Paso Robles Muni, CA, US",
+      "category": "LIFR",
+      "gust_kt": 6,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T13:16:00+00:00"
+    },
+    {
+      "station": "KMKL",
+      "name": "Jackson/McKellar Rgnl, TN, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 0.5,
+      "observed_at": "2026-12-28T13:16:00+00:00"
+    },
+    {
+      "station": "KHUF",
+      "name": "Terre Haute/Hulman Fld, IN, US",
+      "category": "LIFR",
+      "gust_kt": 5,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T13:16:00+00:00"
+    },
+    {
+      "station": "KBKW",
+      "name": "Beckley/Raleigh Cnty, WV, US",
+      "category": "LIFR",
+      "gust_kt": 23,
+      "visibility_mi": 3.0,
+      "observed_at": "2026-12-28T13:16:00+00:00"
+    },
+    {
+      "station": "KBLF",
+      "name": "Bluefield/Mercer Cnty, WV, US",
+      "category": "LIFR",
+      "gust_kt": 18,
+      "visibility_mi": 8.0,
+      "observed_at": "2026-12-28T13:16:00+00:00"
+    },
+    {
+      "station": "KAOO",
+      "name": "Altoona/Blair Cnty, PA, US",
+      "category": "LIFR",
+      "gust_kt": 12,
+      "visibility_mi": 0.75,
+      "observed_at": "2026-12-28T13:16:00+00:00"
+    },
+    {
+      "station": "K63S",
+      "name": "Colville Muni, WA, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T13:15:00+00:00"
+    },
+    {
+      "station": "K4S1",
+      "name": "Gold Beach Muni, OR, US",
+      "category": "VFR",
+      "gust_kt": 38,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-28T13:15:00+00:00"
+    },
+    {
+      "station": "K3S8",
+      "name": "Grants Pass Arpt, OR, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T13:15:00+00:00"
+    },
+    {
+      "station": "K01M",
+      "name": "Tishomingo Cnty, MS, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T13:15:00+00:00"
+    },
+    {
+      "station": "KCAD",
+      "name": "Cadillac/Wexford Cnty, MI, US",
+      "category": "LIFR",
+      "gust_kt": 1,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T13:15:00+00:00"
+    },
+    {
+      "station": "KGPC",
+      "name": "Greencastle/Putnam Cnty, IN, US",
+      "category": "LIFR",
+      "gust_kt": 6,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T13:15:00+00:00"
+    },
+    {
+      "station": "KERY",
+      "name": "Newberry/Luce Cnty, MI, US",
+      "category": "LIFR",
+      "gust_kt": 4,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T13:15:00+00:00"
+    },
     {
       "station": "KMFV",
       "name": "Melfa/Accomack Cnty, VA, US",
@@ -104,156 +224,36 @@
       "observed_at": "2026-12-28T13:15:00+00:00"
     },
     {
-      "station": "KUYF",
-      "name": "London/Madison Cnty, OH, US",
+      "station": "KEDE",
+      "name": "Edenton/Northeast Rgnl, NC, US",
       "category": "IFR",
-      "gust_kt": 9,
+      "gust_kt": 23,
+      "visibility_mi": 1.75,
+      "observed_at": "2026-12-28T13:15:00+00:00"
+    },
+    {
+      "station": "KGEV",
+      "name": "Jefferson/Ashe Cnty, NC, US",
+      "category": "MVFR",
+      "gust_kt": 36,
       "visibility_mi": 4.0,
       "observed_at": "2026-12-28T13:15:00+00:00"
     },
     {
-      "station": "KPVC",
-      "name": "Provincetown Muni, MA, US",
-      "category": "LIFR",
-      "gust_kt": 24,
-      "visibility_mi": 3.0,
-      "observed_at": "2026-12-28T13:14:00+00:00"
-    },
-    {
-      "station": "KPTN",
-      "name": "Patterson/Williams Mem, LA, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-28T13:13:00+00:00"
-    },
-    {
-      "station": "KRDG",
-      "name": "Reading/Spaatz Fld, PA, US",
-      "category": "IFR",
-      "gust_kt": 35,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-28T13:13:00+00:00"
-    },
-    {
-      "station": "KTVR",
-      "name": "Vicksburg/Tallulah Rgnl, LA, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-28T13:12:00+00:00"
-    },
-    {
-      "station": "KCMI",
-      "name": "Champaign/Willard Arpt, IL, US",
+      "station": "KLNP",
+      "name": "Wise/Lonesome Pine Arpt, VA, US",
       "category": "LIFR",
       "gust_kt": 5,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-28T13:12:00+00:00"
+      "visibility_mi": 4.0,
+      "observed_at": "2026-12-28T13:15:00+00:00"
     },
     {
-      "station": "KJFK",
-      "name": "New York/JF Kennedy Intl, NY, US",
+      "station": "KFKN",
+      "name": "Franklin/Rose Arpt, VA, US",
       "category": "IFR",
-      "gust_kt": 37,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-28T13:11:00+00:00"
-    },
-    {
-      "station": "KBAK",
-      "name": "Columbus Muni, IN, US",
-      "category": "IFR",
-      "gust_kt": 6,
-      "visibility_mi": 5.0,
-      "observed_at": "2026-12-28T13:10:00+00:00"
-    },
-    {
-      "station": "KMTO",
-      "name": "Mattoon/Coles Cnty, IL, US",
-      "category": "LIFR",
-      "gust_kt": 3,
-      "visibility_mi": 1.5,
-      "observed_at": "2026-12-28T13:10:00+00:00"
-    },
-    {
-      "station": "KPRB",
-      "name": "Paso Robles Muni, CA, US",
-      "category": "LIFR",
-      "gust_kt": 5,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-12-28T13:09:00+00:00"
-    },
-    {
-      "station": "KPAH",
-      "name": "Paducah/Barkley Rgnl, KY, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-28T13:09:00+00:00"
-    },
-    {
-      "station": "KVRB",
-      "name": "Vero Beach Muni, FL, US",
-      "category": "IFR",
-      "gust_kt": 8,
-      "visibility_mi": 10.0,
-      "observed_at": "2026-12-28T13:09:00+00:00"
-    },
-    {
-      "station": "KEWB",
-      "name": "New Bedford Rgnl, MA, US",
-      "category": "IFR",
-      "gust_kt": 22,
-      "visibility_mi": 3.0,
-      "observed_at": "2026-12-28T13:09:00+00:00"
-    },
-    {
-      "station": "KPLN",
-      "name": "Pellston Rgnl, MI, US",
-      "category": "LIFR",
-      "gust_kt": 0,
-      "visibility_mi": 0.25,
-      "observed_at": "2026-12-28T13:09:00+00:00"
-    },
-    {
-      "station": "KPVD",
-      "name": "Providence/Green Mem, RI, US",
-      "category": "IFR",
-      "gust_kt": 15,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-12-28T13:09:00+00:00"
-    },
-    {
-      "station": "KMIV",
-      "name": "Millville Muni, NJ, US",
-      "category": "IFR",
-      "gust_kt": 42,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-28T13:08:00+00:00"
-    },
-    {
-      "station": "KBOS",
-      "name": "Boston/Logan Intl, MA, US",
-      "category": "IFR",
-      "gust_kt": 25,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-12-28T13:08:00+00:00"
-    },
-    {
-      "station": "KNHK",
-      "name": "Patuxent River NAS, MD, US",
-      "category": "IFR",
-      "gust_kt": 58,
-      "visibility_mi": 1.5,
-      "observed_at": "2026-12-28T13:08:00+00:00"
-    },
-    {
-      "station": "KMKL",
-      "name": "Jackson/McKellar Rgnl, TN, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 1.5,
-      "observed_at": "2026-12-28T13:07:00+00:00"
+      "gust_kt": 27,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-12-28T13:15:00+00:00"
     }
   ],
   "trend": [
@@ -734,6 +734,18 @@
         "IFR": 58,
         "MVFR": 142,
         "VFR": 763
+      },
+      "max_gust_kt": 58
+    },
+    {
+      "at": "2026-12-28T13:19:11.091704+00:00",
+      "stations": 1080,
+      "new_observations": 373,
+      "categories": {
+        "LIFR": 46,
+        "IFR": 54,
+        "MVFR": 145,
+        "VFR": 750
       },
       "max_gust_kt": 58
     }
