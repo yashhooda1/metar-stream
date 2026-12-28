@@ -1,274 +1,262 @@
 {
-  "generated_at": "2026-12-28T21:05:19.534813+00:00",
+  "generated_at": "2026-12-28T22:43:53.298139+00:00",
   "source": "scheduled batch refresh (GitHub Actions)",
   "note": "Hourly batch refresh. The Kafka/Spark streaming pipeline in this repo runs separately; its benchmarks are in the README.",
   "stats": {
-    "stations": 1091,
-    "observations_retained": 1753329,
-    "messages_ingested": 1806420,
+    "stations": 1085,
+    "observations_retained": 1754414,
+    "messages_ingested": 1807505,
     "dedupe_pct": 2.9,
-    "runs": 1675
+    "runs": 1676
   },
   "station_mix": {
-    "K": 983,
+    "K": 977,
     "C": 90,
     "M": 18
   },
   "flight_categories": {
-    "LIFR": 8,
+    "LIFR": 12,
     "IFR": 50,
-    "MVFR": 133,
-    "VFR": 820
+    "MVFR": 129,
+    "VFR": 818
   },
   "top_gusts": [
     {
       "station": "KBOS",
       "name": "Boston/Logan Intl, MA, US",
-      "gust_kt": 61,
-      "observed_at": "2026-12-28T20:54:00+00:00"
-    },
-    {
-      "station": "KSIY",
-      "name": "Montague/Siskiyou Cnty, CA, US",
-      "gust_kt": 53,
-      "observed_at": "2026-12-28T18:53:00+00:00"
-    },
-    {
-      "station": "KBDR",
-      "name": "Bridgeport/Sikorsky Mem, CT, US",
-      "gust_kt": 45,
-      "observed_at": "2026-12-28T20:52:00+00:00"
-    },
-    {
-      "station": "KACK",
-      "name": "Nantucket Mem Arpt, MA, US",
-      "gust_kt": 45,
-      "observed_at": "2026-12-28T19:53:00+00:00"
-    },
-    {
-      "station": "KORH",
-      "name": "Worcester Muni, MA, US",
-      "gust_kt": 43,
-      "observed_at": "2026-12-28T20:54:00+00:00"
-    },
-    {
-      "station": "KBIH",
-      "name": "Bishop Rgnl, CA, US",
-      "gust_kt": 42,
-      "observed_at": "2026-12-28T20:56:00+00:00"
-    },
-    {
-      "station": "KPVD",
-      "name": "Providence/Green Mem, RI, US",
-      "gust_kt": 42,
-      "observed_at": "2026-12-28T20:51:00+00:00"
-    },
-    {
-      "station": "KMUO",
-      "name": "Mountain Home AFB, ID, US",
-      "gust_kt": 36,
-      "observed_at": "2026-12-28T18:55:00+00:00"
-    },
-    {
-      "station": "KMVY",
-      "name": "Marthas Vineyard Arpt, MA, US",
-      "gust_kt": 36,
-      "observed_at": "2026-12-28T20:53:00+00:00"
-    },
-    {
-      "station": "KJFK",
-      "name": "New York/JF Kennedy Intl, NY, US",
-      "gust_kt": 36,
-      "observed_at": "2026-12-28T20:51:00+00:00"
-    },
-    {
-      "station": "KBDL",
-      "name": "Hartford/Bradley Intl, CT, US",
-      "gust_kt": 36,
-      "observed_at": "2026-12-28T20:51:00+00:00"
+      "gust_kt": 55,
+      "observed_at": "2026-12-28T21:56:00+00:00"
     },
     {
       "station": "KPVC",
       "name": "Provincetown Muni, MA, US",
-      "gust_kt": 35,
-      "observed_at": "2026-12-28T20:56:00+00:00"
-    }
-  ],
-  "alerts": [
-    {
-      "station": "CYSC",
-      "name": "Sherbrooke Arpt, QC, CA",
-      "category": "IFR",
-      "gust_kt": 18,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-28T21:05:00+00:00"
-    },
-    {
-      "station": "KARG",
-      "name": "Walnut Ridge Rgnl, AR, US",
-      "category": "IFR",
-      "gust_kt": 0,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-28T21:04:00+00:00"
-    },
-    {
-      "station": "KSLK",
-      "name": "Saranac Lake/Adirondack Rgnl, NY, US",
-      "category": "IFR",
-      "gust_kt": 16,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-28T21:04:00+00:00"
-    },
-    {
-      "station": "KACY",
-      "name": "Atlantic City Intl, NJ, US",
-      "category": "IFR",
-      "gust_kt": 6,
-      "visibility_mi": 1.5,
-      "observed_at": "2026-12-28T21:03:00+00:00"
+      "gust_kt": 45,
+      "observed_at": "2026-12-28T22:24:00+00:00"
     },
     {
       "station": "KCQX",
       "name": "Chatham Muni, MA, US",
-      "category": "IFR",
-      "gust_kt": 34,
-      "visibility_mi": 1.75,
-      "observed_at": "2026-12-28T21:03:00+00:00"
+      "gust_kt": 41,
+      "observed_at": "2026-12-28T22:07:00+00:00"
     },
     {
-      "station": "KINL",
-      "name": "International Falls/Einarson Fld, MN, US",
-      "category": "IFR",
-      "gust_kt": 3,
-      "visibility_mi": 2.0,
-      "observed_at": "2026-12-28T21:01:00+00:00"
-    },
-    {
-      "station": "KLAF",
-      "name": "Lafayette/Purdue Univ Arpt, IN, US",
-      "category": "IFR",
-      "gust_kt": 6,
-      "visibility_mi": 8.0,
-      "observed_at": "2026-12-28T21:01:00+00:00"
-    },
-    {
-      "station": "KGED",
-      "name": "Georgetown/Sussex Cnty, DE, US",
-      "category": "IFR",
-      "gust_kt": 24,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-28T21:01:00+00:00"
-    },
-    {
-      "station": "KBTV",
-      "name": "Burlington Intl, VT, US",
-      "category": "IFR",
-      "gust_kt": 10,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-28T21:01:00+00:00"
-    },
-    {
-      "station": "KBFD",
-      "name": "Bradford Rgnl, PA, US",
-      "category": "IFR",
-      "gust_kt": 18,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-28T21:00:00+00:00"
-    },
-    {
-      "station": "KMSS",
-      "name": "Massena Intl, NY, US",
-      "category": "IFR",
-      "gust_kt": 14,
-      "visibility_mi": 1.25,
-      "observed_at": "2026-12-28T20:59:00+00:00"
-    },
-    {
-      "station": "KSFO",
-      "name": "San Francisco Intl, CA, US",
-      "category": "IFR",
-      "gust_kt": 7,
-      "visibility_mi": 2.5,
-      "observed_at": "2026-12-28T20:56:00+00:00"
+      "station": "KORH",
+      "name": "Worcester Muni, MA, US",
+      "gust_kt": 41,
+      "observed_at": "2026-12-28T21:54:00+00:00"
     },
     {
       "station": "KBIH",
       "name": "Bishop Rgnl, CA, US",
-      "category": "VFR",
-      "gust_kt": 42,
-      "visibility_mi": 9.0,
-      "observed_at": "2026-12-28T20:56:00+00:00"
+      "gust_kt": 40,
+      "observed_at": "2026-12-28T21:56:00+00:00"
     },
     {
-      "station": "KMKT",
-      "name": "Mankato Rgnl, MN, US",
+      "station": "KPVD",
+      "name": "Providence/Green Mem, RI, US",
+      "gust_kt": 38,
+      "observed_at": "2026-12-28T21:58:00+00:00"
+    },
+    {
+      "station": "KPSM",
+      "name": "Portsmouth Intl, NH, US",
+      "gust_kt": 38,
+      "observed_at": "2026-12-28T21:55:00+00:00"
+    },
+    {
+      "station": "KPWM",
+      "name": "Portland Intl, ME, US",
+      "gust_kt": 38,
+      "observed_at": "2026-12-28T21:51:00+00:00"
+    },
+    {
+      "station": "KALB",
+      "name": "Albany Intl, NY, US",
+      "gust_kt": 37,
+      "observed_at": "2026-12-28T21:51:00+00:00"
+    },
+    {
+      "station": "KBDR",
+      "name": "Bridgeport/Sikorsky Mem, CT, US",
+      "gust_kt": 36,
+      "observed_at": "2026-12-28T21:52:00+00:00"
+    },
+    {
+      "station": "KNYG",
+      "name": "Quantico , VA, US",
+      "gust_kt": 35,
+      "observed_at": "2026-12-28T21:56:00+00:00"
+    },
+    {
+      "station": "KCON",
+      "name": "Concord Muni, NH, US",
+      "gust_kt": 35,
+      "observed_at": "2026-12-28T21:51:00+00:00"
+    }
+  ],
+  "alerts": [
+    {
+      "station": "KJST",
+      "name": "Johnstown/Murtha Arpt, PA, US",
+      "category": "LIFR",
+      "gust_kt": 23,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-28T22:41:00+00:00"
+    },
+    {
+      "station": "KAIO",
+      "name": "Atlantic Muni, IA, US",
       "category": "IFR",
-      "gust_kt": 6,
+      "gust_kt": 8,
       "visibility_mi": 10.0,
-      "observed_at": "2026-12-28T20:56:00+00:00"
-    },
-    {
-      "station": "KOKK",
-      "name": "Kokomo Muni, IN, US",
-      "category": "IFR",
-      "gust_kt": 5,
-      "visibility_mi": 6.0,
-      "observed_at": "2026-12-28T20:56:00+00:00"
-    },
-    {
-      "station": "CYWG",
-      "name": "Winnipeg Intl Arpt, MB, CA",
-      "category": "IFR",
-      "gust_kt": 15,
-      "visibility_mi": 12.0,
-      "observed_at": "2026-12-28T20:56:00+00:00"
+      "observed_at": "2026-12-28T22:40:00+00:00"
     },
     {
       "station": "KELZ",
       "name": "Wellsville/Tarantine Fld, NY, US",
       "category": "LIFR",
-      "gust_kt": 17,
-      "visibility_mi": 0.75,
-      "observed_at": "2026-12-28T20:56:00+00:00"
+      "gust_kt": 25,
+      "visibility_mi": 3.0,
+      "observed_at": "2026-12-28T22:40:00+00:00"
     },
     {
-      "station": "KWWD",
-      "name": "Wildwood/Cape May Cnty, NJ, US",
+      "station": "KOVE",
+      "name": "Oroville Muni, CA, US",
+      "category": "IFR",
+      "gust_kt": 8,
+      "visibility_mi": 2.5,
+      "observed_at": "2026-12-28T22:39:00+00:00"
+    },
+    {
+      "station": "KRKD",
+      "name": "Rockland/Knox Cnty, ME, US",
+      "category": "IFR",
+      "gust_kt": 32,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-12-28T22:36:00+00:00"
+    },
+    {
+      "station": "KTMK",
+      "name": "Tillamook Arpt, OR, US",
+      "category": "IFR",
+      "gust_kt": 6,
+      "visibility_mi": 1.5,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KONP",
+      "name": "Newport Muni, OR, US",
+      "category": "LIFR",
+      "gust_kt": 8,
+      "visibility_mi": 1.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "K63S",
+      "name": "Colville Muni, WA, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 0.25,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KAFK",
+      "name": "Nebraska City Muni, NE, US",
+      "category": "LIFR",
+      "gust_kt": 0,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KICL",
+      "name": "Clarinda/Schenck Fld, IA, US",
+      "category": "IFR",
+      "gust_kt": 0,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KLNP",
+      "name": "Wise/Lonesome Pine Arpt, VA, US",
+      "category": "IFR",
+      "gust_kt": 3,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KMKJ",
+      "name": "Marion/Mountain Empire Arpt, VA, US",
+      "category": "IFR",
+      "gust_kt": 15,
+      "visibility_mi": 7.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KGEV",
+      "name": "Jefferson/Ashe Cnty, NC, US",
+      "category": "IFR",
+      "gust_kt": 24,
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KBXM",
+      "name": "Brunswick Exec, ME, US",
+      "category": "IFR",
+      "gust_kt": 27,
+      "visibility_mi": 4.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KOGS",
+      "name": "Ogdensburg Intl, NY, US",
+      "category": "IFR",
+      "gust_kt": 15,
+      "visibility_mi": 6.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KOIC",
+      "name": "Norwich/Eaton Arpt, NY, US",
       "category": "IFR",
       "gust_kt": 20,
-      "visibility_mi": 9.0,
-      "observed_at": "2026-12-28T20:56:00+00:00"
+      "visibility_mi": 10.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
     },
     {
-      "station": "KPVC",
-      "name": "Provincetown Muni, MA, US",
-      "category": "LIFR",
-      "gust_kt": 35,
-      "visibility_mi": 1.0,
-      "observed_at": "2026-12-28T20:56:00+00:00"
-    },
-    {
-      "station": "KASH",
-      "name": "Nashua/Boire Fld, NH, US",
+      "station": "KFSO",
+      "name": "Highgate/Franklin Cnty, VT, US",
       "category": "IFR",
-      "gust_kt": 23,
-      "visibility_mi": 4.0,
-      "observed_at": "2026-12-28T20:56:00+00:00"
+      "gust_kt": 18,
+      "visibility_mi": 3.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KEFK",
+      "name": "Newport/Northeast Kingdom Intl, VT, US",
+      "category": "LIFR",
+      "gust_kt": 15,
+      "visibility_mi": 5.0,
+      "observed_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "station": "KSLK",
+      "name": "Saranac Lake/Adirondack Rgnl, NY, US",
+      "category": "IFR",
+      "gust_kt": 11,
+      "visibility_mi": 1.75,
+      "observed_at": "2026-12-28T22:34:00+00:00"
+    },
+    {
+      "station": "KAST",
+      "name": "Astoria Rgnl, OR, US",
+      "category": "IFR",
+      "gust_kt": 11,
+      "visibility_mi": 1.25,
+      "observed_at": "2026-12-28T22:33:00+00:00"
     }
   ],
   "trend": [
-    {
-      "at": "2026-12-21T22:29:07.863769+00:00",
-      "stations": 1103,
-      "new_observations": 1103,
-      "categories": {
-        "LIFR": 9,
-        "IFR": 19,
-        "MVFR": 79,
-        "VFR": 912
-      },
-      "max_gust_kt": 48
-    },
     {
       "at": "2026-12-22T03:47:44.006387+00:00",
       "stations": 1096,
@@ -772,6 +760,18 @@
         "VFR": 820
       },
       "max_gust_kt": 61
+    },
+    {
+      "at": "2026-12-28T22:43:53.298139+00:00",
+      "stations": 1085,
+      "new_observations": 1085,
+      "categories": {
+        "LIFR": 12,
+        "IFR": 50,
+        "MVFR": 129,
+        "VFR": 818
+      },
+      "max_gust_kt": 55
     }
   ],
   "warnings": []
